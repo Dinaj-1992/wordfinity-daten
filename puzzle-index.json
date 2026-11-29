@@ -3978,7 +3978,8 @@
     "zielwort": "Reif",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0570_reif.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 571,
