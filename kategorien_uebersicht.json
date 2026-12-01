@@ -711,7 +711,6 @@
     "Knorpel",
     "Muskel",
     "Sehne",
-    "Band",
     "Gewebe",
     "Fett",
     "Herz",
@@ -1977,6 +1976,7 @@
     "Puppe",
     "Teddybär",
     "Kuscheltier",
-    "Baustein"
+    "Baustein",
+    "Band"
   ]
 }
