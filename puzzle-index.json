@@ -1061,7 +1061,8 @@
     "zielwort": "Orang-Utan",
     "kategorie": "Tiere",
     "datei": "raetsel/0150_orang-utan.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 151,
@@ -5719,7 +5720,8 @@
     "zielwort": "T-Shirt",
     "kategorie": "Kleidung",
     "datei": "raetsel/0826_t-shirt.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 827,
@@ -8379,14 +8381,16 @@
     "zielwort": "U-Bahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1221_u-bahn.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1222,
     "zielwort": "S-Bahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1222_s-bahn.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1223,
@@ -8673,7 +8677,8 @@
     "zielwort": "E-Bike",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1263_e-bike.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1264,
@@ -9044,7 +9049,8 @@
     "zielwort": "U-Boot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1317_u-boot.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1318,
@@ -9681,7 +9687,8 @@
     "zielwort": "HNO-Arzt",
     "kategorie": "Berufe",
     "datei": "raetsel/1408_hno-arzt.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1409,
@@ -10276,7 +10283,8 @@
     "zielwort": "Kfz-Mechatroniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1493_kfz-mechatroniker.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1494,
@@ -10682,7 +10690,8 @@
     "zielwort": "Lkw-Fahrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1552_lkw-fahrer.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1553,
@@ -12383,7 +12392,8 @@
     "zielwort": "Botanischer Garten",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1797_botanischer garten.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1798,
@@ -12558,7 +12568,8 @@
     "zielwort": "USB-Stick",
     "kategorie": "Technik & Freizeit",
     "datei": "raetsel/1822_usb-stick.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1823,
@@ -12719,14 +12730,16 @@
     "zielwort": "CD-Player",
     "kategorie": "Technik & Freizeit",
     "datei": "raetsel/1845_cd-player.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1846,
     "zielwort": "MP3-Player",
     "kategorie": "Technik & Freizeit",
     "datei": "raetsel/1846_mp3-player.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1847,
@@ -13608,7 +13621,8 @@
     "zielwort": "E-Gitarre",
     "kategorie": "Technik & Freizeit",
     "datei": "raetsel/1975_e-gitarre.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1976,
