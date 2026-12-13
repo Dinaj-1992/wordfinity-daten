@@ -4490,7 +4490,8 @@
     "zielwort": "Pony",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0643_pony.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 644,
@@ -4861,7 +4862,8 @@
     "zielwort": "Spann",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0697_spann.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 698,
@@ -5001,7 +5003,8 @@
     "zielwort": "Band",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0718_band.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 719,
@@ -5275,7 +5278,8 @@
     "zielwort": "Kraft",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0757_kraft.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 758,
@@ -5457,7 +5461,8 @@
     "zielwort": "Pflaster",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0786_pflaster.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 787,
