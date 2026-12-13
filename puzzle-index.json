@@ -2063,7 +2063,8 @@
     "zielwort": "Berliner",
     "kategorie": "Essen & Trinken",
     "datei": "raetsel/0295_berliner.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 296,
