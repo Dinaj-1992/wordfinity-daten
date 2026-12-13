@@ -3718,7 +3718,8 @@
     "zielwort": "Mündung",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0532_mündung.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 533,
