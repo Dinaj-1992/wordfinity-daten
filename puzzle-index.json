@@ -12442,154 +12442,154 @@
   {
     "id": 1801,
     "zielwort": "Computer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1801_computer.json",
     "anzahl": 12686
   },
   {
     "id": 1802,
     "zielwort": "Laptop",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1802_laptop.json",
     "anzahl": 12686
   },
   {
     "id": 1803,
     "zielwort": "Notebook",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1803_notebook.json",
     "anzahl": 12686
   },
   {
     "id": 1804,
     "zielwort": "Tablet",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1804_tablet.json",
     "anzahl": 12686
   },
   {
     "id": 1805,
     "zielwort": "Smartphone",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1805_smartphone.json",
     "anzahl": 12686
   },
   {
     "id": 1806,
     "zielwort": "Handy",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1806_handy.json",
     "anzahl": 12685
   },
   {
     "id": 1807,
     "zielwort": "Telefon",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1807_telefon.json",
     "anzahl": 12686
   },
   {
     "id": 1808,
     "zielwort": "Festnetztelefon",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1808_festnetztelefon.json",
     "anzahl": 12687
   },
   {
     "id": 1809,
     "zielwort": "Smartwatch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1809_smartwatch.json",
     "anzahl": 12687
   },
   {
     "id": 1810,
     "zielwort": "Monitor",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1810_monitor.json",
     "anzahl": 12686
   },
   {
     "id": 1811,
     "zielwort": "Bildschirm",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1811_bildschirm.json",
     "anzahl": 12686
   },
   {
     "id": 1812,
     "zielwort": "Tastatur",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1812_tastatur.json",
     "anzahl": 12686
   },
   {
     "id": 1813,
     "zielwort": "Maus",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1813_maus.json",
     "anzahl": 12686
   },
   {
     "id": 1814,
     "zielwort": "Computermaus",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1814_computermaus.json",
     "anzahl": 12687
   },
   {
     "id": 1815,
     "zielwort": "Mauspad",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1815_mauspad.json",
     "anzahl": 12687
   },
   {
     "id": 1816,
     "zielwort": "Drucker",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1816_drucker.json",
     "anzahl": 12686
   },
   {
     "id": 1817,
     "zielwort": "Scanner",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1817_scanner.json",
     "anzahl": 12686
   },
   {
     "id": 1818,
     "zielwort": "Kopierer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1818_kopierer.json",
     "anzahl": 12687
   },
   {
     "id": 1819,
     "zielwort": "Router",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1819_router.json",
     "anzahl": 12686
   },
   {
     "id": 1820,
     "zielwort": "Modem",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1820_modem.json",
     "anzahl": 12686
   },
   {
     "id": 1821,
     "zielwort": "Festplatte",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1821_festplatte.json",
     "anzahl": 12686
   },
   {
     "id": 1822,
     "zielwort": "USB-Stick",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1822_usb-stick.json",
     "anzahl": 12687,
     "zielwort_entfernt": true
@@ -12597,161 +12597,161 @@
   {
     "id": 1823,
     "zielwort": "Speicherkarte",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1823_speicherkarte.json",
     "anzahl": 12687
   },
   {
     "id": 1824,
     "zielwort": "Ladekabel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1824_ladekabel.json",
     "anzahl": 12686
   },
   {
     "id": 1825,
     "zielwort": "Ladegerät",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1825_ladegerät.json",
     "anzahl": 12686
   },
   {
     "id": 1826,
     "zielwort": "Netzteil",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1826_netzteil.json",
     "anzahl": 12686
   },
   {
     "id": 1827,
     "zielwort": "Steckdose",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1827_steckdose.json",
     "anzahl": 12686
   },
   {
     "id": 1828,
     "zielwort": "Stecker",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1828_stecker.json",
     "anzahl": 12686
   },
   {
     "id": 1829,
     "zielwort": "Mehrfachstecker",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1829_mehrfachstecker.json",
     "anzahl": 12687
   },
   {
     "id": 1830,
     "zielwort": "Verlängerungskabel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1830_verlängerungskabel.json",
     "anzahl": 12687
   },
   {
     "id": 1831,
     "zielwort": "Batterie",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1831_batterie.json",
     "anzahl": 12686
   },
   {
     "id": 1832,
     "zielwort": "Akku",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1832_akku.json",
     "anzahl": 12686
   },
   {
     "id": 1833,
     "zielwort": "Powerbank",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1833_powerbank.json",
     "anzahl": 12687
   },
   {
     "id": 1834,
     "zielwort": "Fernseher",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1834_fernseher.json",
     "anzahl": 12686
   },
   {
     "id": 1835,
     "zielwort": "Fernbedienung",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1835_fernbedienung.json",
     "anzahl": 12686
   },
   {
     "id": 1836,
     "zielwort": "Radio",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1836_radio.json",
     "anzahl": 12686
   },
   {
     "id": 1837,
     "zielwort": "Weltempfänger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1837_weltempfänger.json",
     "anzahl": 12687
   },
   {
     "id": 1838,
     "zielwort": "Lautsprecher",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1838_lautsprecher.json",
     "anzahl": 12687
   },
   {
     "id": 1839,
     "zielwort": "Box",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1839_box.json",
     "anzahl": 12686
   },
   {
     "id": 1840,
     "zielwort": "Kopfhörer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1840_kopfhörer.json",
     "anzahl": 12686
   },
   {
     "id": 1841,
     "zielwort": "Ohrhörer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1841_ohrhörer.json",
     "anzahl": 12687
   },
   {
     "id": 1842,
     "zielwort": "Headset",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1842_headset.json",
     "anzahl": 12686
   },
   {
     "id": 1843,
     "zielwort": "Mikrofon",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1843_mikrofon.json",
     "anzahl": 12686
   },
   {
     "id": 1844,
     "zielwort": "Plattenspieler",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1844_plattenspieler.json",
     "anzahl": 12686
   },
   {
     "id": 1845,
     "zielwort": "CD-Player",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1845_cd-player.json",
     "anzahl": 12687,
     "zielwort_entfernt": true
@@ -12759,7 +12759,7 @@
   {
     "id": 1846,
     "zielwort": "MP3-Player",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1846_mp3-player.json",
     "anzahl": 12687,
     "zielwort_entfernt": true
@@ -12767,273 +12767,273 @@
   {
     "id": 1847,
     "zielwort": "Kamera",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1847_kamera.json",
     "anzahl": 12686
   },
   {
     "id": 1848,
     "zielwort": "Digitalkamera",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1848_digitalkamera.json",
     "anzahl": 12687
   },
   {
     "id": 1849,
     "zielwort": "Spiegelreflexkamera",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1849_spiegelreflexkamera.json",
     "anzahl": 12687
   },
   {
     "id": 1850,
     "zielwort": "Videokamera",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1850_videokamera.json",
     "anzahl": 12687
   },
   {
     "id": 1851,
     "zielwort": "Webcam",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1851_webcam.json",
     "anzahl": 12687
   },
   {
     "id": 1852,
     "zielwort": "Stativ",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1852_stativ.json",
     "anzahl": 12686
   },
   {
     "id": 1853,
     "zielwort": "Objektiv",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1853_objektiv.json",
     "anzahl": 12686
   },
   {
     "id": 1854,
     "zielwort": "Blitzgerät",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1854_blitzgerät.json",
     "anzahl": 12687
   },
   {
     "id": 1855,
     "zielwort": "Fernglas",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1855_fernglas.json",
     "anzahl": 12686
   },
   {
     "id": 1856,
     "zielwort": "Teleskop",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1856_teleskop.json",
     "anzahl": 12686
   },
   {
     "id": 1857,
     "zielwort": "Fernrohr",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1857_fernrohr.json",
     "anzahl": 12687
   },
   {
     "id": 1858,
     "zielwort": "Mikroskop",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1858_mikroskop.json",
     "anzahl": 12686
   },
   {
     "id": 1859,
     "zielwort": "Lupe",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1859_lupe.json",
     "anzahl": 12686
   },
   {
     "id": 1860,
     "zielwort": "Kompass",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1860_kompass.json",
     "anzahl": 12686
   },
   {
     "id": 1861,
     "zielwort": "Navigationsgerät",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1861_navigationsgerät.json",
     "anzahl": 12687
   },
   {
     "id": 1862,
     "zielwort": "Drohne",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1862_drohne.json",
     "anzahl": 12686
   },
   {
     "id": 1863,
     "zielwort": "Roboter",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1863_roboter.json",
     "anzahl": 12687
   },
   {
     "id": 1864,
     "zielwort": "Staubsaugerroboter",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1864_staubsaugerroboter.json",
     "anzahl": 12687
   },
   {
     "id": 1865,
     "zielwort": "Rasenmäher",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1865_rasenmäher.json",
     "anzahl": 12686
   },
   {
     "id": 1867,
     "zielwort": "Bohrmaschine",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1867_bohrmaschine.json",
     "anzahl": 12687
   },
   {
     "id": 1868,
     "zielwort": "Akkuschrauber",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1868_akkuschrauber.json",
     "anzahl": 12687
   },
   {
     "id": 1869,
     "zielwort": "Säge",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1869_säge.json",
     "anzahl": 12686
   },
   {
     "id": 1870,
     "zielwort": "Kettensäge",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1870_kettensäge.json",
     "anzahl": 12687
   },
   {
     "id": 1871,
     "zielwort": "Stichsäge",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1871_stichsäge.json",
     "anzahl": 12687
   },
   {
     "id": 1872,
     "zielwort": "Kreissäge",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1872_kreissäge.json",
     "anzahl": 12687
   },
   {
     "id": 1873,
     "zielwort": "Schleifmaschine",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1873_schleifmaschine.json",
     "anzahl": 12687
   },
   {
     "id": 1874,
     "zielwort": "Hammer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1874_hammer.json",
     "anzahl": 12686
   },
   {
     "id": 1875,
     "zielwort": "Schraubenzieher",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1875_schraubenzieher.json",
     "anzahl": 12687
   },
   {
     "id": 1876,
     "zielwort": "Schraubendreher",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1876_schraubendreher.json",
     "anzahl": 12687
   },
   {
     "id": 1877,
     "zielwort": "Zange",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1877_zange.json",
     "anzahl": 12686
   },
   {
     "id": 1878,
     "zielwort": "Kneifzange",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1878_kneifzange.json",
     "anzahl": 12687
   },
   {
     "id": 1879,
     "zielwort": "Rohrzange",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1879_rohrzange.json",
     "anzahl": 12687
   },
   {
     "id": 1880,
     "zielwort": "Schraubenschlüssel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1880_schraubenschlüssel.json",
     "anzahl": 12687
   },
   {
     "id": 1881,
     "zielwort": "Maßband",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1881_maßband.json",
     "anzahl": 12687
   },
   {
     "id": 1882,
     "zielwort": "Zollstock",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1882_zollstock.json",
     "anzahl": 12687
   },
   {
     "id": 1883,
     "zielwort": "Wasserwaage",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1883_wasserwaage.json",
     "anzahl": 12687
   },
   {
     "id": 1884,
     "zielwort": "Pinsel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1884_pinsel.json",
     "anzahl": 12686
   },
   {
     "id": 1885,
     "zielwort": "Farbroller",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1885_farbroller.json",
     "anzahl": 12687
   },
   {
     "id": 1886,
     "zielwort": "Leiter",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1886_leiter.json",
     "anzahl": 12686,
     "zielwort_entfernt": true
@@ -13041,609 +13041,609 @@
   {
     "id": 1887,
     "zielwort": "Trittleiter",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1887_trittleiter.json",
     "anzahl": 12687
   },
   {
     "id": 1888,
     "zielwort": "Werkzeugkasten",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Technik",
     "datei": "raetsel/1888_werkzeugkasten.json",
     "anzahl": 12687
   },
   {
     "id": 1889,
     "zielwort": "Buch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1889_buch.json",
     "anzahl": 12685
   },
   {
     "id": 1890,
     "zielwort": "Bilderbuch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1890_bilderbuch.json",
     "anzahl": 12686
   },
   {
     "id": 1891,
     "zielwort": "Kinderbuch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1891_kinderbuch.json",
     "anzahl": 12686
   },
   {
     "id": 1892,
     "zielwort": "Märchenbuch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1892_märchenbuch.json",
     "anzahl": 12687
   },
   {
     "id": 1893,
     "zielwort": "Comic",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1893_comic.json",
     "anzahl": 12686
   },
   {
     "id": 1894,
     "zielwort": "Lexikon",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1894_lexikon.json",
     "anzahl": 12686
   },
   {
     "id": 1895,
     "zielwort": "Wörterbuch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1895_wörterbuch.json",
     "anzahl": 12686
   },
   {
     "id": 1896,
     "zielwort": "Atlas",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1896_atlas.json",
     "anzahl": 12687
   },
   {
     "id": 1897,
     "zielwort": "Zeitung",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1897_zeitung.json",
     "anzahl": 12685
   },
   {
     "id": 1898,
     "zielwort": "Zeitschrift",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1898_zeitschrift.json",
     "anzahl": 12685
   },
   {
     "id": 1899,
     "zielwort": "Magazin",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1899_magazin.json",
     "anzahl": 12686
   },
   {
     "id": 1900,
     "zielwort": "Heft",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1900_heft.json",
     "anzahl": 12685
   },
   {
     "id": 1901,
     "zielwort": "Schulheft",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1901_schulheft.json",
     "anzahl": 12687
   },
   {
     "id": 1902,
     "zielwort": "Notizbuch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1902_notizbuch.json",
     "anzahl": 12686
   },
   {
     "id": 1903,
     "zielwort": "Tagebuch",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1903_tagebuch.json",
     "anzahl": 12686
   },
   {
     "id": 1904,
     "zielwort": "Kalender",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1904_kalender.json",
     "anzahl": 12686
   },
   {
     "id": 1905,
     "zielwort": "Wandkalender",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1905_wandkalender.json",
     "anzahl": 12687
   },
   {
     "id": 1906,
     "zielwort": "Stift",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1906_stift.json",
     "anzahl": 12686
   },
   {
     "id": 1907,
     "zielwort": "Bleistift",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1907_bleistift.json",
     "anzahl": 12686
   },
   {
     "id": 1908,
     "zielwort": "Buntstift",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1908_buntstift.json",
     "anzahl": 12687
   },
   {
     "id": 1909,
     "zielwort": "Filzstift",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1909_filzstift.json",
     "anzahl": 12687
   },
   {
     "id": 1910,
     "zielwort": "Füller",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1910_füller.json",
     "anzahl": 12687
   },
   {
     "id": 1911,
     "zielwort": "Kugelschreiber",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1911_kugelschreiber.json",
     "anzahl": 12686
   },
   {
     "id": 1912,
     "zielwort": "Textmarker",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1912_textmarker.json",
     "anzahl": 12687
   },
   {
     "id": 1913,
     "zielwort": "Kreide",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1913_kreide.json",
     "anzahl": 12686
   },
   {
     "id": 1915,
     "zielwort": "Radiergummi",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1915_radiergummi.json",
     "anzahl": 12687
   },
   {
     "id": 1916,
     "zielwort": "Spitzer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1916_spitzer.json",
     "anzahl": 12687
   },
   {
     "id": 1917,
     "zielwort": "Lineal",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1917_lineal.json",
     "anzahl": 12686
   },
   {
     "id": 1918,
     "zielwort": "Geodreieck",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1918_geodreieck.json",
     "anzahl": 12687
   },
   {
     "id": 1919,
     "zielwort": "Zirkel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1919_zirkel.json",
     "anzahl": 12686
   },
   {
     "id": 1920,
     "zielwort": "Schere",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1920_schere.json",
     "anzahl": 12686
   },
   {
     "id": 1921,
     "zielwort": "Kleber",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1921_kleber.json",
     "anzahl": 12687
   },
   {
     "id": 1922,
     "zielwort": "Klebestift",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1922_klebestift.json",
     "anzahl": 12687
   },
   {
     "id": 1923,
     "zielwort": "Tesafilm",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1923_tesafilm.json",
     "anzahl": 12687
   },
   {
     "id": 1924,
     "zielwort": "Rucksack",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1924_rucksack.json",
     "anzahl": 12686
   },
   {
     "id": 1925,
     "zielwort": "Schulranzen",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1925_schulranzen.json",
     "anzahl": 12687
   },
   {
     "id": 1926,
     "zielwort": "Mäppchen",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1926_mäppchen.json",
     "anzahl": 12687
   },
   {
     "id": 1927,
     "zielwort": "Federmäppchen",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1927_federmäppchen.json",
     "anzahl": 12687
   },
   {
     "id": 1929,
     "zielwort": "Wasserfarben",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1929_wasserfarben.json",
     "anzahl": 12687
   },
   {
     "id": 1930,
     "zielwort": "Staffelei",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1930_staffelei.json",
     "anzahl": 12687
   },
   {
     "id": 1931,
     "zielwort": "Leinwand",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1931_leinwand.json",
     "anzahl": 12686
   },
   {
     "id": 1932,
     "zielwort": "Ball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1932_ball.json",
     "anzahl": 12686
   },
   {
     "id": 1933,
     "zielwort": "Fußball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1933_fußball.json",
     "anzahl": 12686
   },
   {
     "id": 1934,
     "zielwort": "Basketball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1934_basketball.json",
     "anzahl": 12687
   },
   {
     "id": 1935,
     "zielwort": "Volleyball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1935_volleyball.json",
     "anzahl": 12686
   },
   {
     "id": 1936,
     "zielwort": "Handball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1936_handball.json",
     "anzahl": 12686
   },
   {
     "id": 1937,
     "zielwort": "Tennisball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1937_tennisball.json",
     "anzahl": 12687
   },
   {
     "id": 1938,
     "zielwort": "Tischtennisball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1938_tischtennisball.json",
     "anzahl": 12687
   },
   {
     "id": 1939,
     "zielwort": "Golfball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1939_golfball.json",
     "anzahl": 12687
   },
   {
     "id": 1940,
     "zielwort": "Federball",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1940_federball.json",
     "anzahl": 12687
   },
   {
     "id": 1941,
     "zielwort": "Schläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1941_schläger.json",
     "anzahl": 12686
   },
   {
     "id": 1942,
     "zielwort": "Tennisschläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1942_tennisschläger.json",
     "anzahl": 12687
   },
   {
     "id": 1943,
     "zielwort": "Tischtennisschläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1943_tischtennisschläger.json",
     "anzahl": 12687
   },
   {
     "id": 1944,
     "zielwort": "Badmintonschläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1944_badmintonschläger.json",
     "anzahl": 12687
   },
   {
     "id": 1945,
     "zielwort": "Golfschläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1945_golfschläger.json",
     "anzahl": 12687
   },
   {
     "id": 1946,
     "zielwort": "Hockeyschläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1946_hockeyschläger.json",
     "anzahl": 12687
   },
   {
     "id": 1947,
     "zielwort": "Baseballschläger",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1947_baseballschläger.json",
     "anzahl": 12686
   },
   {
     "id": 1948,
     "zielwort": "Tor",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1948_tor.json",
     "anzahl": 12686
   },
   {
     "id": 1949,
     "zielwort": "Fußballtor",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1949_fußballtor.json",
     "anzahl": 12687
   },
   {
     "id": 1950,
     "zielwort": "Netz",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1950_netz.json",
     "anzahl": 12685
   },
   {
     "id": 1951,
     "zielwort": "Korb",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1951_korb.json",
     "anzahl": 12686
   },
   {
     "id": 1952,
     "zielwort": "Basketballkorb",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1952_basketballkorb.json",
     "anzahl": 12687
   },
   {
     "id": 1953,
     "zielwort": "Ski",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1953_ski.json",
     "anzahl": 12687
   },
   {
     "id": 1954,
     "zielwort": "Snowboard",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1954_snowboard.json",
     "anzahl": 12687
   },
   {
     "id": 1955,
     "zielwort": "Schlittschuh",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1955_schlittschuh.json",
     "anzahl": 12687
   },
   {
     "id": 1956,
     "zielwort": "Inlineskates",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1956_inlineskates.json",
     "anzahl": 12687
   },
   {
     "id": 1957,
     "zielwort": "Rollschuhe",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1957_rollschuhe.json",
     "anzahl": 12687
   },
   {
     "id": 1958,
     "zielwort": "Helm",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1958_helm.json",
     "anzahl": 12686
   },
   {
     "id": 1959,
     "zielwort": "Fahrradhelm",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1959_fahrradhelm.json",
     "anzahl": 12687
   },
   {
     "id": 1960,
     "zielwort": "Skihelm",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1960_skihelm.json",
     "anzahl": 12687
   },
   {
     "id": 1961,
     "zielwort": "Schwimmbrille",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1961_schwimmbrille.json",
     "anzahl": 12687
   },
   {
     "id": 1962,
     "zielwort": "Taucherbrille",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1962_taucherbrille.json",
     "anzahl": 12687
   },
   {
     "id": 1963,
     "zielwort": "Schnorchel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1963_schnorchel.json",
     "anzahl": 12687
   },
   {
     "id": 1964,
     "zielwort": "Schwimmflügel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1964_schwimmflügel.json",
     "anzahl": 12687
   },
   {
     "id": 1965,
     "zielwort": "Luftmatratze",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1965_luftmatratze.json",
     "anzahl": 12687
   },
   {
     "id": 1966,
     "zielwort": "Schwimmring",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1966_schwimmring.json",
     "anzahl": 12687
   },
   {
     "id": 1967,
     "zielwort": "Zelt",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1967_zelt.json",
     "anzahl": 12686
   },
   {
     "id": 1968,
     "zielwort": "Schlafsack",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1968_schlafsack.json",
     "anzahl": 12686
   },
   {
     "id": 1969,
     "zielwort": "Isomatte",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1969_isomatte.json",
     "anzahl": 12687
   },
   {
     "id": 1970,
     "zielwort": "Lagerfeuer",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1970_lagerfeuer.json",
     "anzahl": 12686
   },
   {
     "id": 1971,
     "zielwort": "Angel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1971_angel.json",
     "anzahl": 12686
   },
   {
     "id": 1972,
     "zielwort": "Angelrute",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1972_angelrute.json",
     "anzahl": 12687
   },
   {
     "id": 1973,
     "zielwort": "Kescher",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1973_kescher.json",
     "anzahl": 12687
   },
   {
     "id": 1974,
     "zielwort": "Gitarre",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1974_gitarre.json",
     "anzahl": 12686
   },
   {
     "id": 1975,
     "zielwort": "E-Gitarre",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1975_e-gitarre.json",
     "anzahl": 12687,
     "zielwort_entfernt": true
@@ -13651,168 +13651,168 @@
   {
     "id": 1976,
     "zielwort": "Klavier",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1976_klavier.json",
     "anzahl": 12686
   },
   {
     "id": 1977,
     "zielwort": "Flügel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1977_flügel.json",
     "anzahl": 12687
   },
   {
     "id": 1978,
     "zielwort": "Keyboard",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1978_keyboard.json",
     "anzahl": 12687
   },
   {
     "id": 1979,
     "zielwort": "Geige",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1979_geige.json",
     "anzahl": 12686
   },
   {
     "id": 1980,
     "zielwort": "Violine",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1980_violine.json",
     "anzahl": 12687
   },
   {
     "id": 1981,
     "zielwort": "Cello",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1981_cello.json",
     "anzahl": 12687
   },
   {
     "id": 1982,
     "zielwort": "Kontrabass",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1982_kontrabass.json",
     "anzahl": 12686
   },
   {
     "id": 1983,
     "zielwort": "Harfe",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1983_harfe.json",
     "anzahl": 12686
   },
   {
     "id": 1984,
     "zielwort": "Flöte",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1984_flöte.json",
     "anzahl": 12686
   },
   {
     "id": 1985,
     "zielwort": "Blockflöte",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1985_blockflöte.json",
     "anzahl": 12687
   },
   {
     "id": 1986,
     "zielwort": "Querflöte",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1986_querflöte.json",
     "anzahl": 12687
   },
   {
     "id": 1987,
     "zielwort": "Trompete",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1987_trompete.json",
     "anzahl": 12686
   },
   {
     "id": 1988,
     "zielwort": "Posaune",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1988_posaune.json",
     "anzahl": 12687
   },
   {
     "id": 1989,
     "zielwort": "Saxofon",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1989_saxofon.json",
     "anzahl": 12687
   },
   {
     "id": 1990,
     "zielwort": "Klarinette",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1990_klarinette.json",
     "anzahl": 12686
   },
   {
     "id": 1991,
     "zielwort": "Trommel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1991_trommel.json",
     "anzahl": 12686
   },
   {
     "id": 1992,
     "zielwort": "Schlagzeug",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1992_schlagzeug.json",
     "anzahl": 12686
   },
   {
     "id": 1994,
     "zielwort": "Triangel",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1994_triangel.json",
     "anzahl": 12687
   },
   {
     "id": 1995,
     "zielwort": "Mundharmonika",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1995_mundharmonika.json",
     "anzahl": 12686
   },
   {
     "id": 1996,
     "zielwort": "Akkordeon",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1996_akkordeon.json",
     "anzahl": 12686
   },
   {
     "id": 1997,
     "zielwort": "Puppe",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1997_puppe.json",
     "anzahl": 12686
   },
   {
     "id": 1998,
     "zielwort": "Teddybär",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1998_teddybär.json",
     "anzahl": 12687
   },
   {
     "id": 1999,
     "zielwort": "Kuscheltier",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/1999_kuscheltier.json",
     "anzahl": 12687
   },
   {
     "id": 2000,
     "zielwort": "Baustein",
-    "kategorie": "Technik & Freizeit",
+    "kategorie": "Freizeit",
     "datei": "raetsel/2000_baustein.json",
     "anzahl": 12686
   }
