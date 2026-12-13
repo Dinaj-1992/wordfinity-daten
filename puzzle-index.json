@@ -7121,7 +7121,8 @@
     "zielwort": "Decke",
     "kategorie": "Haushalt",
     "datei": "raetsel/1035_decke.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1036,
@@ -7324,7 +7325,8 @@
     "zielwort": "Läufer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1064_läufer.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1065,
@@ -8200,7 +8202,8 @@
     "zielwort": "Schaufel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1194_schaufel.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1195,
