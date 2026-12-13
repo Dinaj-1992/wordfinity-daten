@@ -2708,7 +2708,8 @@
     "zielwort": "Braten",
     "kategorie": "Essen & Trinken",
     "datei": "raetsel/0389_braten.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 390,
