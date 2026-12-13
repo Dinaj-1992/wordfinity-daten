@@ -60,7 +60,8 @@
     "zielwort": "Hahn",
     "kategorie": "Tiere",
     "datei": "raetsel/0009_hahn.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 10,
@@ -1416,7 +1417,8 @@
     "zielwort": "Birne",
     "kategorie": "Essen & Trinken",
     "datei": "raetsel/0202_birne.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 203,
@@ -2943,7 +2945,8 @@
     "zielwort": "Kiefer",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0423_kiefer.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 424,
@@ -4239,7 +4242,8 @@
     "zielwort": "Kiefer",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0608_kiefer.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 609,
@@ -6544,7 +6548,8 @@
     "zielwort": "Absatz",
     "kategorie": "Kleidung",
     "datei": "raetsel/0950_absatz.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 951,
@@ -7015,7 +7020,8 @@
     "zielwort": "Bank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1021_bank.json",
-    "anzahl": 12685
+    "anzahl": 12685,
+    "zielwort_entfernt": true
   },
   {
     "id": 1022,
@@ -8397,7 +8403,8 @@
     "zielwort": "Zug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1223_zug.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1224,
@@ -12273,7 +12280,8 @@
     "zielwort": "Schloss",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1780_schloss.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1781,
@@ -13012,7 +13020,8 @@
     "zielwort": "Leiter",
     "kategorie": "Technik & Freizeit",
     "datei": "raetsel/1886_leiter.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1887,
