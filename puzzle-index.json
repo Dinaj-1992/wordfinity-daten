@@ -9549,28 +9549,32 @@
     "zielwort": "Anker",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1387_anker.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1388,
     "zielwort": "Segel",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1388_segel.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1389,
     "zielwort": "Ruder",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1389_ruder.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 1390,
     "zielwort": "Paddel",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1390_paddel.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 1391,
