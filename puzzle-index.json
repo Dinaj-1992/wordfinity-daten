@@ -231,7 +231,8 @@
     "zielwort": "Star",
     "kategorie": "Tiere",
     "datei": "raetsel/0033_star.json",
-    "anzahl": 12686
+    "anzahl": 12686,
+    "zielwort_entfernt": true
   },
   {
     "id": 34,
@@ -431,7 +432,8 @@
     "zielwort": "Kranich",
     "kategorie": "Tiere",
     "datei": "raetsel/0061_kranich.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 62,
@@ -476,7 +478,8 @@
     "zielwort": "Albatros",
     "kategorie": "Tiere",
     "datei": "raetsel/0067_albatros.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 68,
@@ -575,7 +578,8 @@
     "zielwort": "Eichelhäher",
     "kategorie": "Tiere",
     "datei": "raetsel/0082_eichelhäher.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 83,
