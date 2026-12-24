@@ -690,63 +690,63 @@
     "zielwort": "Löwe",
     "kategorie": "Tiere",
     "datei": "raetsel/0097_löwe.json",
-    "anzahl": 12687
+    "anzahl": 12708
   },
   {
     "id": 98,
     "zielwort": "Tiger",
     "kategorie": "Tiere",
     "datei": "raetsel/0098_tiger.json",
-    "anzahl": 12686
+    "anzahl": 12707
   },
   {
     "id": 99,
     "zielwort": "Leopard",
     "kategorie": "Tiere",
     "datei": "raetsel/0099_leopard.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 100,
     "zielwort": "Jaguar",
     "kategorie": "Tiere",
     "datei": "raetsel/0100_jaguar.json",
-    "anzahl": 12687
+    "anzahl": 12705
   },
   {
     "id": 101,
     "zielwort": "Gepard",
     "kategorie": "Tiere",
     "datei": "raetsel/0101_gepard.json",
-    "anzahl": 12687
+    "anzahl": 12709
   },
   {
     "id": 102,
     "zielwort": "Puma",
     "kategorie": "Tiere",
     "datei": "raetsel/0102_puma.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 103,
     "zielwort": "Luchs",
     "kategorie": "Tiere",
     "datei": "raetsel/0103_luchs.json",
-    "anzahl": 12686
+    "anzahl": 12704
   },
   {
     "id": 104,
     "zielwort": "Panther",
     "kategorie": "Tiere",
     "datei": "raetsel/0104_panther.json",
-    "anzahl": 12686
+    "anzahl": 12707
   },
   {
     "id": 105,
     "zielwort": "Schneeleopard",
     "kategorie": "Tiere",
     "datei": "raetsel/0105_schneeleopard.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 106,
@@ -761,56 +761,56 @@
     "zielwort": "Wildkatze",
     "kategorie": "Tiere",
     "datei": "raetsel/0107_wildkatze.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 108,
     "zielwort": "Bär",
     "kategorie": "Tiere",
     "datei": "raetsel/0108_bär.json",
-    "anzahl": 12687
+    "anzahl": 12709
   },
   {
     "id": 109,
     "zielwort": "Braunbär",
     "kategorie": "Tiere",
     "datei": "raetsel/0109_braunbär.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 110,
     "zielwort": "Eisbär",
     "kategorie": "Tiere",
     "datei": "raetsel/0110_eisbär.json",
-    "anzahl": 12686
+    "anzahl": 12708
   },
   {
     "id": 111,
     "zielwort": "Schwarzbär",
     "kategorie": "Tiere",
     "datei": "raetsel/0111_schwarzbär.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 112,
     "zielwort": "Panda",
     "kategorie": "Tiere",
     "datei": "raetsel/0112_panda.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 113,
     "zielwort": "Koala",
     "kategorie": "Tiere",
     "datei": "raetsel/0113_koala.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 114,
     "zielwort": "Känguru",
     "kategorie": "Tiere",
     "datei": "raetsel/0114_känguru.json",
-    "anzahl": 12686
+    "anzahl": 12701
   },
   {
     "id": 115,
@@ -833,35 +833,35 @@
     "zielwort": "Wolf",
     "kategorie": "Tiere",
     "datei": "raetsel/0117_wolf.json",
-    "anzahl": 12687
+    "anzahl": 12705
   },
   {
     "id": 118,
     "zielwort": "Fuchs",
     "kategorie": "Tiere",
     "datei": "raetsel/0118_fuchs.json",
-    "anzahl": 12687
+    "anzahl": 12708
   },
   {
     "id": 119,
     "zielwort": "Rotfuchs",
     "kategorie": "Tiere",
     "datei": "raetsel/0119_rotfuchs.json",
-    "anzahl": 12687
+    "anzahl": 12705
   },
   {
     "id": 120,
     "zielwort": "Polarfuchs",
     "kategorie": "Tiere",
     "datei": "raetsel/0120_polarfuchs.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 121,
     "zielwort": "Kojote",
     "kategorie": "Tiere",
     "datei": "raetsel/0121_kojote.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 122,
@@ -884,28 +884,28 @@
     "zielwort": "Hyäne",
     "kategorie": "Tiere",
     "datei": "raetsel/0124_hyäne.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 125,
     "zielwort": "Dachs",
     "kategorie": "Tiere",
     "datei": "raetsel/0125_dachs.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 126,
     "zielwort": "Marder",
     "kategorie": "Tiere",
     "datei": "raetsel/0126_marder.json",
-    "anzahl": 12686
+    "anzahl": 12705
   },
   {
     "id": 127,
     "zielwort": "Steinmarder",
     "kategorie": "Tiere",
     "datei": "raetsel/0127_steinmarder.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 128,
@@ -920,7 +920,7 @@
     "zielwort": "Wiesel",
     "kategorie": "Tiere",
     "datei": "raetsel/0129_wiesel.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 130,
@@ -943,28 +943,28 @@
     "zielwort": "Otter",
     "kategorie": "Tiere",
     "datei": "raetsel/0132_otter.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 133,
     "zielwort": "Fischotter",
     "kategorie": "Tiere",
     "datei": "raetsel/0133_fischotter.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 134,
     "zielwort": "Seeotter",
     "kategorie": "Tiere",
     "datei": "raetsel/0134_seeotter.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 135,
     "zielwort": "Biber",
     "kategorie": "Tiere",
     "datei": "raetsel/0135_biber.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 136,
@@ -987,14 +987,14 @@
     "zielwort": "Eichhörnchen",
     "kategorie": "Tiere",
     "datei": "raetsel/0138_eichhörnchen.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 139,
     "zielwort": "Murmeltier",
     "kategorie": "Tiere",
     "datei": "raetsel/0139_murmeltier.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 140,
@@ -1009,21 +1009,21 @@
     "zielwort": "Stachelschwein",
     "kategorie": "Tiere",
     "datei": "raetsel/0141_stachelschwein.json",
-    "anzahl": 12687
+    "anzahl": 12701
   },
   {
     "id": 142,
     "zielwort": "Igel",
     "kategorie": "Tiere",
     "datei": "raetsel/0142_igel.json",
-    "anzahl": 12686
+    "anzahl": 12705
   },
   {
     "id": 143,
     "zielwort": "Maulwurf",
     "kategorie": "Tiere",
     "datei": "raetsel/0143_maulwurf.json",
-    "anzahl": 12686
+    "anzahl": 12700
   },
   {
     "id": 144,
@@ -1038,28 +1038,28 @@
     "zielwort": "Fledermaus",
     "kategorie": "Tiere",
     "datei": "raetsel/0145_fledermaus.json",
-    "anzahl": 12686
+    "anzahl": 12703
   },
   {
     "id": 147,
     "zielwort": "Affe",
     "kategorie": "Tiere",
     "datei": "raetsel/0147_affe.json",
-    "anzahl": 12686
+    "anzahl": 12702
   },
   {
     "id": 148,
     "zielwort": "Schimpanse",
     "kategorie": "Tiere",
     "datei": "raetsel/0148_schimpanse.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 149,
     "zielwort": "Gorilla",
     "kategorie": "Tiere",
     "datei": "raetsel/0149_gorilla.json",
-    "anzahl": 12686
+    "anzahl": 12700
   },
   {
     "id": 150,
@@ -1074,7 +1074,7 @@
     "zielwort": "Pavian",
     "kategorie": "Tiere",
     "datei": "raetsel/0151_pavian.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 153,
@@ -1089,70 +1089,70 @@
     "zielwort": "Faultier",
     "kategorie": "Tiere",
     "datei": "raetsel/0154_faultier.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 155,
     "zielwort": "Ameisenbär",
     "kategorie": "Tiere",
     "datei": "raetsel/0155_ameisenbär.json",
-    "anzahl": 12687
+    "anzahl": 12702
   },
   {
     "id": 156,
     "zielwort": "Gürteltier",
     "kategorie": "Tiere",
     "datei": "raetsel/0156_gürteltier.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 157,
     "zielwort": "Elefant",
     "kategorie": "Tiere",
     "datei": "raetsel/0157_elefant.json",
-    "anzahl": 12686
+    "anzahl": 12710
   },
   {
     "id": 158,
     "zielwort": "Nashorn",
     "kategorie": "Tiere",
     "datei": "raetsel/0158_nashorn.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 159,
     "zielwort": "Flusspferd",
     "kategorie": "Tiere",
     "datei": "raetsel/0159_flusspferd.json",
-    "anzahl": 12687
+    "anzahl": 12705
   },
   {
     "id": 160,
     "zielwort": "Giraffe",
     "kategorie": "Tiere",
     "datei": "raetsel/0160_giraffe.json",
-    "anzahl": 12687
+    "anzahl": 12705
   },
   {
     "id": 161,
     "zielwort": "Zebra",
     "kategorie": "Tiere",
     "datei": "raetsel/0161_zebra.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 162,
     "zielwort": "Antilope",
     "kategorie": "Tiere",
     "datei": "raetsel/0162_antilope.json",
-    "anzahl": 12687
+    "anzahl": 12708
   },
   {
     "id": 163,
     "zielwort": "Gazelle",
     "kategorie": "Tiere",
     "datei": "raetsel/0163_gazelle.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 164,
@@ -1167,14 +1167,14 @@
     "zielwort": "Büffel",
     "kategorie": "Tiere",
     "datei": "raetsel/0165_büffel.json",
-    "anzahl": 12686
+    "anzahl": 12702
   },
   {
     "id": 166,
     "zielwort": "Bison",
     "kategorie": "Tiere",
     "datei": "raetsel/0166_bison.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 167,
@@ -1189,42 +1189,42 @@
     "zielwort": "Kamel",
     "kategorie": "Tiere",
     "datei": "raetsel/0168_kamel.json",
-    "anzahl": 12686
+    "anzahl": 12703
   },
   {
     "id": 169,
     "zielwort": "Dromedar",
     "kategorie": "Tiere",
     "datei": "raetsel/0169_dromedar.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 170,
     "zielwort": "Lama",
     "kategorie": "Tiere",
     "datei": "raetsel/0170_lama.json",
-    "anzahl": 12686
+    "anzahl": 12705
   },
   {
     "id": 171,
     "zielwort": "Alpaka",
     "kategorie": "Tiere",
     "datei": "raetsel/0171_alpaka.json",
-    "anzahl": 12687
+    "anzahl": 12702
   },
   {
     "id": 172,
     "zielwort": "Hirsch",
     "kategorie": "Tiere",
     "datei": "raetsel/0172_hirsch.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 173,
     "zielwort": "Rothirsch",
     "kategorie": "Tiere",
     "datei": "raetsel/0173_rothirsch.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 174,
@@ -1239,28 +1239,28 @@
     "zielwort": "Reh",
     "kategorie": "Tiere",
     "datei": "raetsel/0175_reh.json",
-    "anzahl": 12686
+    "anzahl": 12704
   },
   {
     "id": 176,
     "zielwort": "Elch",
     "kategorie": "Tiere",
     "datei": "raetsel/0176_elch.json",
-    "anzahl": 12686
+    "anzahl": 12708
   },
   {
     "id": 177,
     "zielwort": "Rentier",
     "kategorie": "Tiere",
     "datei": "raetsel/0177_rentier.json",
-    "anzahl": 12687
+    "anzahl": 12707
   },
   {
     "id": 178,
     "zielwort": "Wildschwein",
     "kategorie": "Tiere",
     "datei": "raetsel/0178_wildschwein.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 179,
@@ -1291,14 +1291,14 @@
     "zielwort": "Erdmännchen",
     "kategorie": "Tiere",
     "datei": "raetsel/0182_erdmännchen.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 184,
     "zielwort": "Waschbär",
     "kategorie": "Tiere",
     "datei": "raetsel/0184_waschbär.json",
-    "anzahl": 12686
+    "anzahl": 12706
   },
   {
     "id": 185,
@@ -1313,28 +1313,28 @@
     "zielwort": "Robbe",
     "kategorie": "Tiere",
     "datei": "raetsel/0186_robbe.json",
-    "anzahl": 12687
+    "anzahl": 12706
   },
   {
     "id": 187,
     "zielwort": "Seehund",
     "kategorie": "Tiere",
     "datei": "raetsel/0187_seehund.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 188,
     "zielwort": "Seelöwe",
     "kategorie": "Tiere",
     "datei": "raetsel/0188_seelöwe.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 189,
     "zielwort": "Walross",
     "kategorie": "Tiere",
     "datei": "raetsel/0189_walross.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 190,
@@ -1349,42 +1349,42 @@
     "zielwort": "Wal",
     "kategorie": "Tiere",
     "datei": "raetsel/0191_wal.json",
-    "anzahl": 12687
+    "anzahl": 12711
   },
   {
     "id": 192,
     "zielwort": "Blauwal",
     "kategorie": "Tiere",
     "datei": "raetsel/0192_blauwal.json",
-    "anzahl": 12687
+    "anzahl": 12708
   },
   {
     "id": 193,
     "zielwort": "Buckelwal",
     "kategorie": "Tiere",
     "datei": "raetsel/0193_buckelwal.json",
-    "anzahl": 12687
+    "anzahl": 12709
   },
   {
     "id": 194,
     "zielwort": "Pottwal",
     "kategorie": "Tiere",
     "datei": "raetsel/0194_pottwal.json",
-    "anzahl": 12687
+    "anzahl": 12712
   },
   {
     "id": 195,
     "zielwort": "Orca",
     "kategorie": "Tiere",
     "datei": "raetsel/0195_orca.json",
-    "anzahl": 12687
+    "anzahl": 12711
   },
   {
     "id": 196,
     "zielwort": "Delfin",
     "kategorie": "Tiere",
     "datei": "raetsel/0196_delfin.json",
-    "anzahl": 12687
+    "anzahl": 12714
   },
   {
     "id": 197,
@@ -1407,7 +1407,7 @@
     "zielwort": "Hai",
     "kategorie": "Tiere",
     "datei": "raetsel/0200_hai.json",
-    "anzahl": 12686
+    "anzahl": 12706
   },
   {
     "id": 201,
