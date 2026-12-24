@@ -4200,21 +4200,21 @@
     "zielwort": "Kopf",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0601_kopf.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 602,
     "zielwort": "Gesicht",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0602_gesicht.json",
-    "anzahl": 12685
+    "anzahl": 12684
   },
   {
     "id": 603,
     "zielwort": "Stirn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0603_stirn.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 604,
@@ -4235,14 +4235,14 @@
     "zielwort": "Backe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0606_backe.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 607,
     "zielwort": "Kinn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0607_kinn.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 608,
@@ -4271,77 +4271,77 @@
     "zielwort": "Auge",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0611_auge.json",
-    "anzahl": 12685
+    "anzahl": 12692
   },
   {
     "id": 612,
     "zielwort": "Augapfel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0612_augapfel.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 613,
     "zielwort": "Augenlid",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0613_augenlid.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 614,
     "zielwort": "Augenbraue",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0614_augenbraue.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 615,
     "zielwort": "Wimper",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0615_wimper.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 616,
     "zielwort": "Pupille",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0616_pupille.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 617,
     "zielwort": "Iris",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0617_iris.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 618,
     "zielwort": "Träne",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0618_träne.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 619,
     "zielwort": "Nase",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0619_nase.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 620,
     "zielwort": "Nasenloch",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0620_nasenloch.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 621,
     "zielwort": "Nasenspitze",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0621_nasenspitze.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 622,
@@ -4355,140 +4355,140 @@
     "zielwort": "Ohr",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0623_ohr.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 624,
     "zielwort": "Ohrläppchen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0624_ohrläppchen.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 625,
     "zielwort": "Ohrmuschel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0625_ohrmuschel.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 626,
     "zielwort": "Trommelfell",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0626_trommelfell.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 627,
     "zielwort": "Mund",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0627_mund.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 628,
     "zielwort": "Lippe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0628_lippe.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 629,
     "zielwort": "Oberlippe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0629_oberlippe.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 630,
     "zielwort": "Unterlippe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0630_unterlippe.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 631,
     "zielwort": "Zunge",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0631_zunge.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 632,
     "zielwort": "Gaumen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0632_gaumen.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 633,
     "zielwort": "Zahn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0633_zahn.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 634,
     "zielwort": "Schneidezahn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0634_schneidezahn.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 635,
     "zielwort": "Eckzahn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0635_eckzahn.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 636,
     "zielwort": "Backenzahn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0636_backenzahn.json",
-    "anzahl": 12687
+    "anzahl": 12697
   },
   {
     "id": 637,
     "zielwort": "Milchzahn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0637_milchzahn.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 638,
     "zielwort": "Zahnfleisch",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0638_zahnfleisch.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 639,
     "zielwort": "Haar",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0639_haar.json",
-    "anzahl": 12686
+    "anzahl": 12698
   },
   {
     "id": 640,
     "zielwort": "Kopfhaar",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0640_kopfhaar.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 641,
     "zielwort": "Locke",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0641_locke.json",
-    "anzahl": 12687
+    "anzahl": 12697
   },
   {
     "id": 642,
     "zielwort": "Zopf",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0642_zopf.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 643,
@@ -4503,364 +4503,364 @@
     "zielwort": "Bart",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0644_bart.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 645,
     "zielwort": "Schnurrbart",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0645_schnurrbart.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 646,
     "zielwort": "Vollbart",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0646_vollbart.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 647,
     "zielwort": "Hals",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0647_hals.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 648,
     "zielwort": "Nacken",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0648_nacken.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 649,
     "zielwort": "Kehle",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0649_kehle.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 650,
     "zielwort": "Rachen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0650_rachen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 651,
     "zielwort": "Schulter",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0651_schulter.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 652,
     "zielwort": "Schulterblatt",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0652_schulterblatt.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 653,
     "zielwort": "Schlüsselbein",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0653_schlüsselbein.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 654,
     "zielwort": "Arm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0654_arm.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 655,
     "zielwort": "Oberarm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0655_oberarm.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 656,
     "zielwort": "Unterarm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0656_unterarm.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 657,
     "zielwort": "Ellenbogen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0657_ellenbogen.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 658,
     "zielwort": "Handgelenk",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0658_handgelenk.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 659,
     "zielwort": "Hand",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0659_hand.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 660,
     "zielwort": "Handfläche",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0660_handfläche.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 661,
     "zielwort": "Handrücken",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0661_handrücken.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 662,
     "zielwort": "Faust",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0662_faust.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 663,
     "zielwort": "Finger",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0663_finger.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 664,
     "zielwort": "Daumen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0664_daumen.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 665,
     "zielwort": "Zeigefinger",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0665_zeigefinger.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 666,
     "zielwort": "Mittelfinger",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0666_mittelfinger.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 667,
     "zielwort": "Ringfinger",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0667_ringfinger.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 669,
     "zielwort": "Fingernagel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0669_fingernagel.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 670,
     "zielwort": "Fingerkuppe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0670_fingerkuppe.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 671,
     "zielwort": "Knöchel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0671_knöchel.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 672,
     "zielwort": "Brust",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0672_brust.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 673,
     "zielwort": "Brustkorb",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0673_brustkorb.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 674,
     "zielwort": "Rippe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0674_rippe.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 675,
     "zielwort": "Bauch",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0675_bauch.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 676,
     "zielwort": "Bauchnabel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0676_bauchnabel.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 677,
     "zielwort": "Taille",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0677_taille.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 678,
     "zielwort": "Hüfte",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0678_hüfte.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 679,
     "zielwort": "Rücken",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0679_rücken.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 680,
     "zielwort": "Wirbelsäule",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0680_wirbelsäule.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 681,
     "zielwort": "Wirbel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0681_wirbel.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 682,
     "zielwort": "Becken",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0682_becken.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 683,
     "zielwort": "Bein",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0683_bein.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 684,
     "zielwort": "Oberschenkel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0684_oberschenkel.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 685,
     "zielwort": "Unterschenkel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0685_unterschenkel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 686,
     "zielwort": "Wade",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0686_wade.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 687,
     "zielwort": "Schienbein",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0687_schienbein.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 688,
     "zielwort": "Knie",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0688_knie.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 689,
     "zielwort": "Kniescheibe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0689_kniescheibe.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 690,
     "zielwort": "Kniekehle",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0690_kniekehle.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 691,
     "zielwort": "Fußgelenk",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0691_fußgelenk.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 692,
     "zielwort": "Sprunggelenk",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0692_sprunggelenk.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 693,
     "zielwort": "Fuß",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0693_fuß.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 694,
     "zielwort": "Ferse",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0694_ferse.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 695,
     "zielwort": "Hacke",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0695_hacke.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 696,
     "zielwort": "Fußsohle",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0696_fußsohle.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 697,
@@ -4875,133 +4875,133 @@
     "zielwort": "Zeh",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0698_zeh.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 699,
     "zielwort": "Zehe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0699_zehe.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 700,
     "zielwort": "Fußnagel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0700_fußnagel.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 701,
     "zielwort": "Haut",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0701_haut.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 702,
     "zielwort": "Pore",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0702_pore.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 703,
     "zielwort": "Sommersprosse",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0703_sommersprosse.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 704,
     "zielwort": "Muttermal",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0704_muttermal.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 705,
     "zielwort": "Leberfleck",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0705_leberfleck.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 706,
     "zielwort": "Falte",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0706_falte.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 707,
     "zielwort": "Grübchen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0707_grübchen.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 708,
     "zielwort": "Narbe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0708_narbe.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 709,
     "zielwort": "Blase",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0709_blase.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 711,
     "zielwort": "Knochen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0711_knochen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 712,
     "zielwort": "Skelett",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0712_skelett.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 713,
     "zielwort": "Schädel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0713_schädel.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 714,
     "zielwort": "Gelenk",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0714_gelenk.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 715,
     "zielwort": "Knorpel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0715_knorpel.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 716,
     "zielwort": "Muskel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0716_muskel.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 717,
     "zielwort": "Sehne",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0717_sehne.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 718,
@@ -5016,70 +5016,70 @@
     "zielwort": "Gewebe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0719_gewebe.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 720,
     "zielwort": "Fett",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0720_fett.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 721,
     "zielwort": "Herz",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0721_herz.json",
-    "anzahl": 12685
+    "anzahl": 12690
   },
   {
     "id": 722,
     "zielwort": "Herzschlag",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0722_herzschlag.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 723,
     "zielwort": "Puls",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0723_puls.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 724,
     "zielwort": "Blut",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0724_blut.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 725,
     "zielwort": "Blutgefäß",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0725_blutgefäß.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 726,
     "zielwort": "Ader",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0726_ader.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 727,
     "zielwort": "Arterie",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0727_arterie.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 728,
     "zielwort": "Vene",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0728_vene.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 729,
@@ -5094,189 +5094,189 @@
     "zielwort": "Lunge",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0730_lunge.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 731,
     "zielwort": "Lungenflügel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0731_lungenflügel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 732,
     "zielwort": "Atem",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0732_atem.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 733,
     "zielwort": "Atemzug",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0733_atemzug.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 734,
     "zielwort": "Luftröhre",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0734_luftröhre.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 735,
     "zielwort": "Speiseröhre",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0735_speiseröhre.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 736,
     "zielwort": "Magen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0736_magen.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 737,
     "zielwort": "Darm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0737_darm.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 738,
     "zielwort": "Dünndarm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0738_dünndarm.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 739,
     "zielwort": "Dickdarm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0739_dickdarm.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 740,
     "zielwort": "Blinddarm",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0740_blinddarm.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 741,
     "zielwort": "Leber",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0741_leber.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 742,
     "zielwort": "Galle",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0742_galle.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 743,
     "zielwort": "Gallenblase",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0743_gallenblase.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 744,
     "zielwort": "Niere",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0744_niere.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 745,
     "zielwort": "Milz",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0745_milz.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 746,
     "zielwort": "Bauchspeicheldrüse",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0746_bauchspeicheldrüse.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 747,
     "zielwort": "Schilddrüse",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0747_schilddrüse.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 748,
     "zielwort": "Mandel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0748_mandel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 749,
     "zielwort": "Gehirn",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0749_gehirn.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 750,
     "zielwort": "Nerv",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0750_nerv.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 751,
     "zielwort": "Rückenmark",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0751_rückenmark.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 752,
     "zielwort": "Zelle",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0752_zelle.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 753,
     "zielwort": "Blutkörperchen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0753_blutkörperchen.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 754,
     "zielwort": "Speichel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0754_speichel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 755,
     "zielwort": "Schweiß",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0755_schweiß.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 756,
     "zielwort": "Gesundheit",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0756_gesundheit.json",
-    "anzahl": 12685
+    "anzahl": 12691
   },
   {
     "id": 757,
@@ -5291,91 +5291,91 @@
     "zielwort": "Energie",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0758_energie.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 759,
     "zielwort": "Ausdauer",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0759_ausdauer.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 760,
     "zielwort": "Schlaf",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0760_schlaf.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 761,
     "zielwort": "Traum",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0761_traum.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 762,
     "zielwort": "Gähnen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0762_gähnen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 763,
     "zielwort": "Niesen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0763_niesen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 764,
     "zielwort": "Husten",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0764_husten.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 765,
     "zielwort": "Schnupfen",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0765_schnupfen.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 766,
     "zielwort": "Erkältung",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0766_erkältung.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 767,
     "zielwort": "Fieber",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0767_fieber.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 768,
     "zielwort": "Schüttelfrost",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0768_schüttelfrost.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 769,
     "zielwort": "Kopfschmerz",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0769_kopfschmerz.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 771,
     "zielwort": "Zahnschmerz",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0771_zahnschmerz.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 774,
@@ -5389,77 +5389,77 @@
     "zielwort": "Schramme",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0775_schramme.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 776,
     "zielwort": "Kratzer",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0776_kratzer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 777,
     "zielwort": "Beule",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0777_beule.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 778,
     "zielwort": "Bluterguss",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0778_bluterguss.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 779,
     "zielwort": "Prellung",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0779_prellung.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 780,
     "zielwort": "Verstauchung",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0780_verstauchung.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 781,
     "zielwort": "Knochenbruch",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0781_knochenbruch.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 782,
     "zielwort": "Gips",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0782_gips.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 783,
     "zielwort": "Gipsverband",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0783_gipsverband.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 784,
     "zielwort": "Verband",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0784_verband.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 785,
     "zielwort": "Mullbinde",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0785_mullbinde.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 786,
@@ -5474,21 +5474,21 @@
     "zielwort": "Heftpflaster",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0787_heftpflaster.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 788,
     "zielwort": "Salbe",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0788_salbe.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 789,
     "zielwort": "Creme",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0789_creme.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 790,
@@ -5502,35 +5502,35 @@
     "zielwort": "Nasenspray",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0791_nasenspray.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 792,
     "zielwort": "Hustensaft",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0792_hustensaft.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 793,
     "zielwort": "Tablette",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0793_tablette.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 794,
     "zielwort": "Kapsel",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0794_kapsel.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 795,
     "zielwort": "Medizin",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0795_medizin.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 796,
@@ -5544,28 +5544,28 @@
     "zielwort": "Stethoskop",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0797_stethoskop.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 798,
     "zielwort": "Spritze",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0798_spritze.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 799,
     "zielwort": "Impfung",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0799_impfung.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 800,
     "zielwort": "Krücke",
     "kategorie": "Körper & Gesundheit",
     "datei": "raetsel/0800_krücke.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 801,
