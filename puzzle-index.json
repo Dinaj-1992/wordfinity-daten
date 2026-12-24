@@ -2797,154 +2797,154 @@
     "zielwort": "Baum",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0401_baum.json",
-    "anzahl": 12686
+    "anzahl": 12701
   },
   {
     "id": 402,
     "zielwort": "Strauch",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0402_strauch.json",
-    "anzahl": 12686
+    "anzahl": 12698
   },
   {
     "id": 403,
     "zielwort": "Busch",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0403_busch.json",
-    "anzahl": 12686
+    "anzahl": 12696
   },
   {
     "id": 404,
     "zielwort": "Blume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0404_blume.json",
-    "anzahl": 12686
+    "anzahl": 12703
   },
   {
     "id": 405,
     "zielwort": "Pflanze",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0405_pflanze.json",
-    "anzahl": 12686
+    "anzahl": 12697
   },
   {
     "id": 406,
     "zielwort": "Gras",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0406_gras.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 407,
     "zielwort": "Wiese",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0407_wiese.json",
-    "anzahl": 12686
+    "anzahl": 12697
   },
   {
     "id": 408,
     "zielwort": "Rasen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0408_rasen.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 409,
     "zielwort": "Moos",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0409_moos.json",
-    "anzahl": 12686
+    "anzahl": 12697
   },
   {
     "id": 410,
     "zielwort": "Farn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0410_farn.json",
-    "anzahl": 12687
+    "anzahl": 12697
   },
   {
     "id": 411,
     "zielwort": "Alge",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0411_alge.json",
-    "anzahl": 12687
+    "anzahl": 12700
   },
   {
     "id": 412,
     "zielwort": "Schilf",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0412_schilf.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 413,
     "zielwort": "Bambus",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0413_bambus.json",
-    "anzahl": 12686
+    "anzahl": 12698
   },
   {
     "id": 414,
     "zielwort": "Kaktus",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0414_kaktus.json",
-    "anzahl": 12686
+    "anzahl": 12700
   },
   {
     "id": 415,
     "zielwort": "Palme",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0415_palme.json",
-    "anzahl": 12686
+    "anzahl": 12699
   },
   {
     "id": 416,
     "zielwort": "Nadelbaum",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0416_nadelbaum.json",
-    "anzahl": 12687
+    "anzahl": 12700
   },
   {
     "id": 417,
     "zielwort": "Laubbaum",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0417_laubbaum.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 418,
     "zielwort": "Eiche",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0418_eiche.json",
-    "anzahl": 12686
+    "anzahl": 12703
   },
   {
     "id": 419,
     "zielwort": "Buche",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0419_buche.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 420,
     "zielwort": "Birke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0420_birke.json",
-    "anzahl": 12687
+    "anzahl": 12700
   },
   {
     "id": 421,
     "zielwort": "Tanne",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0421_tanne.json",
-    "anzahl": 12686
+    "anzahl": 12700
   },
   {
     "id": 422,
     "zielwort": "Fichte",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0422_fichte.json",
-    "anzahl": 12686
+    "anzahl": 12697
   },
   {
     "id": 423,
@@ -2959,35 +2959,35 @@
     "zielwort": "Lärche",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0424_lärche.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 425,
     "zielwort": "Ahorn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0425_ahorn.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 426,
     "zielwort": "Kastanie",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0426_kastanie.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 427,
     "zielwort": "Linde",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0427_linde.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 428,
     "zielwort": "Weide",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0428_weide.json",
-    "anzahl": 12686
+    "anzahl": 12697
   },
   {
     "id": 429,
@@ -3002,7 +3002,7 @@
     "zielwort": "Pappel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0430_pappel.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 431,
@@ -3041,14 +3041,14 @@
     "zielwort": "Rose",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0436_rose.json",
-    "anzahl": 12687
+    "anzahl": 12701
   },
   {
     "id": 437,
     "zielwort": "Tulpe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0437_tulpe.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 438,
@@ -3063,49 +3063,49 @@
     "zielwort": "Osterglocke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0439_osterglocke.json",
-    "anzahl": 12687
+    "anzahl": 12701
   },
   {
     "id": 440,
     "zielwort": "Sonnenblume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0440_sonnenblume.json",
-    "anzahl": 12687
+    "anzahl": 12702
   },
   {
     "id": 441,
     "zielwort": "Gänseblümchen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0441_gänseblümchen.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 442,
     "zielwort": "Löwenzahn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0442_löwenzahn.json",
-    "anzahl": 12686
+    "anzahl": 12700
   },
   {
     "id": 443,
     "zielwort": "Mohnblume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0443_mohnblume.json",
-    "anzahl": 12687
+    "anzahl": 12701
   },
   {
     "id": 444,
     "zielwort": "Kornblume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0444_kornblume.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 445,
     "zielwort": "Veilchen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0445_veilchen.json",
-    "anzahl": 12687
+    "anzahl": 12701
   },
   {
     "id": 446,
@@ -3120,14 +3120,14 @@
     "zielwort": "Schneeglöckchen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0447_schneeglöckchen.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 448,
     "zielwort": "Krokus",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0448_krokus.json",
-    "anzahl": 12687
+    "anzahl": 12700
   },
   {
     "id": 449,
@@ -3142,28 +3142,28 @@
     "zielwort": "Lilie",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0450_lilie.json",
-    "anzahl": 12686
+    "anzahl": 12702
   },
   {
     "id": 451,
     "zielwort": "Orchidee",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0451_orchidee.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 452,
     "zielwort": "Nelke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0452_nelke.json",
-    "anzahl": 12687
+    "anzahl": 12702
   },
   {
     "id": 453,
     "zielwort": "Geranie",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0453_geranie.json",
-    "anzahl": 12687
+    "anzahl": 12704
   },
   {
     "id": 454,
@@ -3178,217 +3178,217 @@
     "zielwort": "Lavendel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0455_lavendel.json",
-    "anzahl": 12686
+    "anzahl": 12704
   },
   {
     "id": 456,
     "zielwort": "Distel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0456_distel.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 457,
     "zielwort": "Brennnessel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0457_brennnessel.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 458,
     "zielwort": "Klee",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0458_klee.json",
-    "anzahl": 12687
+    "anzahl": 12698
   },
   {
     "id": 459,
     "zielwort": "Efeu",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0459_efeu.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 460,
     "zielwort": "Seerose",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0460_seerose.json",
-    "anzahl": 12687
+    "anzahl": 12703
   },
   {
     "id": 461,
     "zielwort": "Blatt",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0461_blatt.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 462,
     "zielwort": "Blüte",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0462_blüte.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 463,
     "zielwort": "Knospe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0463_knospe.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 464,
     "zielwort": "Stiel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0464_stiel.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 465,
     "zielwort": "Stängel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0465_stängel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 466,
     "zielwort": "Zweig",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0466_zweig.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 467,
     "zielwort": "Ast",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0467_ast.json",
-    "anzahl": 12685
+    "anzahl": 12695
   },
   {
     "id": 468,
     "zielwort": "Stamm",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0468_stamm.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 469,
     "zielwort": "Baumstamm",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0469_baumstamm.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 470,
     "zielwort": "Rinde",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0470_rinde.json",
-    "anzahl": 12686
+    "anzahl": 12697
   },
   {
     "id": 471,
     "zielwort": "Wurzel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0471_wurzel.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 472,
     "zielwort": "Krone",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0472_krone.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 473,
     "zielwort": "Baumkrone",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0473_baumkrone.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 474,
     "zielwort": "Tannenzapfen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0474_tannenzapfen.json",
-    "anzahl": 12687
+    "anzahl": 12697
   },
   {
     "id": 475,
     "zielwort": "Eichel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0475_eichel.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 476,
     "zielwort": "Nadel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0476_nadel.json",
-    "anzahl": 12686
+    "anzahl": 12699
   },
   {
     "id": 477,
     "zielwort": "Dorn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0477_dorn.json",
-    "anzahl": 12687
+    "anzahl": 12699
   },
   {
     "id": 478,
     "zielwort": "Stachel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0478_stachel.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 479,
     "zielwort": "Pollen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0479_pollen.json",
-    "anzahl": 12687
+    "anzahl": 12697
   },
   {
     "id": 480,
     "zielwort": "Samen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0480_samen.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 481,
     "zielwort": "Wald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0481_wald.json",
-    "anzahl": 12686
+    "anzahl": 12702
   },
   {
     "id": 482,
     "zielwort": "Regenwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0482_regenwald.json",
-    "anzahl": 12686
+    "anzahl": 12695
   },
   {
     "id": 483,
     "zielwort": "Urwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0483_urwald.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 484,
     "zielwort": "Nadelwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0484_nadelwald.json",
-    "anzahl": 12687
+    "anzahl": 12700
   },
   {
     "id": 485,
     "zielwort": "Laubwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0485_laubwald.json",
-    "anzahl": 12687
+    "anzahl": 12697
   },
   {
     "id": 486,
