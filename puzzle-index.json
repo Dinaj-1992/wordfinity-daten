@@ -6892,140 +6892,140 @@
     "zielwort": "Tisch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1001_tisch.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1002,
     "zielwort": "Esstisch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1002_esstisch.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1003,
     "zielwort": "Couchtisch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1003_couchtisch.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1004,
     "zielwort": "Schreibtisch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1004_schreibtisch.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1005,
     "zielwort": "Nachttisch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1005_nachttisch.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1006,
     "zielwort": "Beistelltisch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1006_beistelltisch.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1007,
     "zielwort": "Stuhl",
     "kategorie": "Haushalt",
     "datei": "raetsel/1007_stuhl.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 1008,
     "zielwort": "Holzstuhl",
     "kategorie": "Haushalt",
     "datei": "raetsel/1008_holzstuhl.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1009,
     "zielwort": "Drehstuhl",
     "kategorie": "Haushalt",
     "datei": "raetsel/1009_drehstuhl.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 1010,
     "zielwort": "Bürostuhl",
     "kategorie": "Haushalt",
     "datei": "raetsel/1010_bürostuhl.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1011,
     "zielwort": "Klappstuhl",
     "kategorie": "Haushalt",
     "datei": "raetsel/1011_klappstuhl.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 1012,
     "zielwort": "Sessel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1012_sessel.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 1013,
     "zielwort": "Ohrensessel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1013_ohrensessel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1014,
     "zielwort": "Schaukelstuhl",
     "kategorie": "Haushalt",
     "datei": "raetsel/1014_schaukelstuhl.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1015,
     "zielwort": "Sofa",
     "kategorie": "Haushalt",
     "datei": "raetsel/1015_sofa.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1016,
     "zielwort": "Couch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1016_couch.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1017,
     "zielwort": "Ecksofa",
     "kategorie": "Haushalt",
     "datei": "raetsel/1017_ecksofa.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1018,
     "zielwort": "Schlafsofa",
     "kategorie": "Haushalt",
     "datei": "raetsel/1018_schlafsofa.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1019,
     "zielwort": "Hocker",
     "kategorie": "Haushalt",
     "datei": "raetsel/1019_hocker.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 1020,
     "zielwort": "Sitzsack",
     "kategorie": "Haushalt",
     "datei": "raetsel/1020_sitzsack.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1021,
@@ -7040,91 +7040,91 @@
     "zielwort": "Eckbank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1022_eckbank.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1023,
     "zielwort": "Bett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1023_bett.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1024,
     "zielwort": "Doppelbett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1024_doppelbett.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1025,
     "zielwort": "Einzelbett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1025_einzelbett.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1026,
     "zielwort": "Hochbett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1026_hochbett.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1027,
     "zielwort": "Etagenbett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1027_etagenbett.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1028,
     "zielwort": "Kinderbett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1028_kinderbett.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1029,
     "zielwort": "Gitterbett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1029_gitterbett.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1030,
     "zielwort": "Matratze",
     "kategorie": "Haushalt",
     "datei": "raetsel/1030_matratze.json",
-    "anzahl": 12686
+    "anzahl": 12694
   },
   {
     "id": 1031,
     "zielwort": "Lattenrost",
     "kategorie": "Haushalt",
     "datei": "raetsel/1031_lattenrost.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1032,
     "zielwort": "Kopfkissen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1032_kopfkissen.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1033,
     "zielwort": "Kissen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1033_kissen.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1034,
     "zielwort": "Bettdecke",
     "kategorie": "Haushalt",
     "datei": "raetsel/1034_bettdecke.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1035,
@@ -7139,133 +7139,133 @@
     "zielwort": "Wolldecke",
     "kategorie": "Haushalt",
     "datei": "raetsel/1036_wolldecke.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1037,
     "zielwort": "Tagesdecke",
     "kategorie": "Haushalt",
     "datei": "raetsel/1037_tagesdecke.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1038,
     "zielwort": "Bettlaken",
     "kategorie": "Haushalt",
     "datei": "raetsel/1038_bettlaken.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1039,
     "zielwort": "Bettbezug",
     "kategorie": "Haushalt",
     "datei": "raetsel/1039_bettbezug.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1040,
     "zielwort": "Kissenbezug",
     "kategorie": "Haushalt",
     "datei": "raetsel/1040_kissenbezug.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1041,
     "zielwort": "Schrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1041_schrank.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1042,
     "zielwort": "Kleiderschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1042_kleiderschrank.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1043,
     "zielwort": "Wandschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1043_wandschrank.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1044,
     "zielwort": "Bücherschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1044_bücherschrank.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1045,
     "zielwort": "Schuhschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1045_schuhschrank.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1046,
     "zielwort": "Küchenschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1046_küchenschrank.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1047,
     "zielwort": "Hängeschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1047_hängeschrank.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1048,
     "zielwort": "Spiegelschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1048_spiegelschrank.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1049,
     "zielwort": "Kommode",
     "kategorie": "Haushalt",
     "datei": "raetsel/1049_kommode.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1050,
     "zielwort": "Sideboard",
     "kategorie": "Haushalt",
     "datei": "raetsel/1050_sideboard.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1051,
     "zielwort": "Regal",
     "kategorie": "Haushalt",
     "datei": "raetsel/1051_regal.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1052,
     "zielwort": "Bücherregal",
     "kategorie": "Haushalt",
     "datei": "raetsel/1052_bücherregal.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1053,
     "zielwort": "Wandregal",
     "kategorie": "Haushalt",
     "datei": "raetsel/1053_wandregal.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1054,
     "zielwort": "Schuhregal",
     "kategorie": "Haushalt",
     "datei": "raetsel/1054_schuhregal.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1055,
@@ -7279,42 +7279,42 @@
     "zielwort": "Truhe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1056_truhe.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1057,
     "zielwort": "Garderobe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1057_garderobe.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1058,
     "zielwort": "Kleiderbügel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1058_kleiderbügel.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1059,
     "zielwort": "Kleiderhaken",
     "kategorie": "Haushalt",
     "datei": "raetsel/1059_kleiderhaken.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1060,
     "zielwort": "Spiegel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1060_spiegel.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1061,
     "zielwort": "Wandspiegel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1061_wandspiegel.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1062,
@@ -7328,7 +7328,7 @@
     "zielwort": "Teppich",
     "kategorie": "Haushalt",
     "datei": "raetsel/1063_teppich.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1064,
@@ -7343,21 +7343,21 @@
     "zielwort": "Fußmatte",
     "kategorie": "Haushalt",
     "datei": "raetsel/1065_fußmatte.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1066,
     "zielwort": "Vorhang",
     "kategorie": "Haushalt",
     "datei": "raetsel/1066_vorhang.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1067,
     "zielwort": "Gardine",
     "kategorie": "Haushalt",
     "datei": "raetsel/1067_gardine.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1068,
@@ -7372,21 +7372,21 @@
     "zielwort": "Jalousie",
     "kategorie": "Haushalt",
     "datei": "raetsel/1069_jalousie.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1070,
     "zielwort": "Lampe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1070_lampe.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1071,
     "zielwort": "Deckenlampe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1071_deckenlampe.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1072,
@@ -7400,21 +7400,21 @@
     "zielwort": "Tischlampe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1073_tischlampe.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1074,
     "zielwort": "Nachttischlampe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1074_nachttischlampe.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1075,
     "zielwort": "Wandlampe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1075_wandlampe.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1076,
@@ -7435,28 +7435,28 @@
     "zielwort": "Glühbirne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1078_glühbirne.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1079,
     "zielwort": "Taschenlampe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1079_taschenlampe.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1080,
     "zielwort": "Kerze",
     "kategorie": "Haushalt",
     "datei": "raetsel/1080_kerze.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1081,
     "zielwort": "Teelicht",
     "kategorie": "Haushalt",
     "datei": "raetsel/1081_teelicht.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1082,
@@ -7470,35 +7470,35 @@
     "zielwort": "Streichholz",
     "kategorie": "Haushalt",
     "datei": "raetsel/1083_streichholz.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1084,
     "zielwort": "Feuerzeug",
     "kategorie": "Haushalt",
     "datei": "raetsel/1084_feuerzeug.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1085,
     "zielwort": "Uhr",
     "kategorie": "Haushalt",
     "datei": "raetsel/1085_uhr.json",
-    "anzahl": 12685
+    "anzahl": 12686
   },
   {
     "id": 1086,
     "zielwort": "Wanduhr",
     "kategorie": "Haushalt",
     "datei": "raetsel/1086_wanduhr.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1087,
     "zielwort": "Wecker",
     "kategorie": "Haushalt",
     "datei": "raetsel/1087_wecker.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1088,
@@ -7512,588 +7512,588 @@
     "zielwort": "Bild",
     "kategorie": "Haushalt",
     "datei": "raetsel/1089_bild.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1090,
     "zielwort": "Bilderrahmen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1090_bilderrahmen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1091,
     "zielwort": "Poster",
     "kategorie": "Haushalt",
     "datei": "raetsel/1091_poster.json",
-    "anzahl": 12685
+    "anzahl": 12688
   },
   {
     "id": 1092,
     "zielwort": "Vase",
     "kategorie": "Haushalt",
     "datei": "raetsel/1092_vase.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1093,
     "zielwort": "Blumenvase",
     "kategorie": "Haushalt",
     "datei": "raetsel/1093_blumenvase.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1094,
     "zielwort": "Blumentopf",
     "kategorie": "Haushalt",
     "datei": "raetsel/1094_blumentopf.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1096,
     "zielwort": "Gießkanne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1096_gießkanne.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1097,
     "zielwort": "Kühlschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1097_kühlschrank.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1098,
     "zielwort": "Gefrierschrank",
     "kategorie": "Haushalt",
     "datei": "raetsel/1098_gefrierschrank.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1099,
     "zielwort": "Gefriertruhe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1099_gefriertruhe.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1100,
     "zielwort": "Herd",
     "kategorie": "Haushalt",
     "datei": "raetsel/1100_herd.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1101,
     "zielwort": "Elektroherd",
     "kategorie": "Haushalt",
     "datei": "raetsel/1101_elektroherd.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1102,
     "zielwort": "Gasherd",
     "kategorie": "Haushalt",
     "datei": "raetsel/1102_gasherd.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1103,
     "zielwort": "Backofen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1103_backofen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1104,
     "zielwort": "Mikrowelle",
     "kategorie": "Haushalt",
     "datei": "raetsel/1104_mikrowelle.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1105,
     "zielwort": "Spülmaschine",
     "kategorie": "Haushalt",
     "datei": "raetsel/1105_spülmaschine.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1106,
     "zielwort": "Geschirrspüler",
     "kategorie": "Haushalt",
     "datei": "raetsel/1106_geschirrspüler.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1107,
     "zielwort": "Dunstabzugshaube",
     "kategorie": "Haushalt",
     "datei": "raetsel/1107_dunstabzugshaube.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1108,
     "zielwort": "Spüle",
     "kategorie": "Haushalt",
     "datei": "raetsel/1108_spüle.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1109,
     "zielwort": "Spülbecken",
     "kategorie": "Haushalt",
     "datei": "raetsel/1109_spülbecken.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1110,
     "zielwort": "Wasserhahn",
     "kategorie": "Haushalt",
     "datei": "raetsel/1110_wasserhahn.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 1111,
     "zielwort": "Kaffeemaschine",
     "kategorie": "Haushalt",
     "datei": "raetsel/1111_kaffeemaschine.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1112,
     "zielwort": "Wasserkocher",
     "kategorie": "Haushalt",
     "datei": "raetsel/1112_wasserkocher.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1113,
     "zielwort": "Toaster",
     "kategorie": "Haushalt",
     "datei": "raetsel/1113_toaster.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1114,
     "zielwort": "Mixer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1114_mixer.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1115,
     "zielwort": "Stabmixer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1115_stabmixer.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1116,
     "zielwort": "Handrührgerät",
     "kategorie": "Haushalt",
     "datei": "raetsel/1116_handrührgerät.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1117,
     "zielwort": "Küchenmaschine",
     "kategorie": "Haushalt",
     "datei": "raetsel/1117_küchenmaschine.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1118,
     "zielwort": "Waffeleisen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1118_waffeleisen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1119,
     "zielwort": "Sandwichmaker",
     "kategorie": "Haushalt",
     "datei": "raetsel/1119_sandwichmaker.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1120,
     "zielwort": "Entsafter",
     "kategorie": "Haushalt",
     "datei": "raetsel/1120_entsafter.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1121,
     "zielwort": "Teller",
     "kategorie": "Haushalt",
     "datei": "raetsel/1121_teller.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1122,
     "zielwort": "Suppenteller",
     "kategorie": "Haushalt",
     "datei": "raetsel/1122_suppenteller.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1123,
     "zielwort": "Frühstücksteller",
     "kategorie": "Haushalt",
     "datei": "raetsel/1123_frühstücksteller.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1124,
     "zielwort": "Kuchenteller",
     "kategorie": "Haushalt",
     "datei": "raetsel/1124_kuchenteller.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1125,
     "zielwort": "Schüssel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1125_schüssel.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1126,
     "zielwort": "Salatschüssel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1126_salatschüssel.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1128,
     "zielwort": "Tasse",
     "kategorie": "Haushalt",
     "datei": "raetsel/1128_tasse.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1129,
     "zielwort": "Kaffeetasse",
     "kategorie": "Haushalt",
     "datei": "raetsel/1129_kaffeetasse.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1130,
     "zielwort": "Teetasse",
     "kategorie": "Haushalt",
     "datei": "raetsel/1130_teetasse.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1131,
     "zielwort": "Becher",
     "kategorie": "Haushalt",
     "datei": "raetsel/1131_becher.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1132,
     "zielwort": "Trinkbecher",
     "kategorie": "Haushalt",
     "datei": "raetsel/1132_trinkbecher.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1133,
     "zielwort": "Zahnputzbecher",
     "kategorie": "Haushalt",
     "datei": "raetsel/1133_zahnputzbecher.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1134,
     "zielwort": "Glas",
     "kategorie": "Haushalt",
     "datei": "raetsel/1134_glas.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1135,
     "zielwort": "Trinkglas",
     "kategorie": "Haushalt",
     "datei": "raetsel/1135_trinkglas.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1136,
     "zielwort": "Wasserglas",
     "kategorie": "Haushalt",
     "datei": "raetsel/1136_wasserglas.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1138,
     "zielwort": "Krug",
     "kategorie": "Haushalt",
     "datei": "raetsel/1138_krug.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1139,
     "zielwort": "Wasserkrug",
     "kategorie": "Haushalt",
     "datei": "raetsel/1139_wasserkrug.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1140,
     "zielwort": "Karaffe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1140_karaffe.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1141,
     "zielwort": "Teekanne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1141_teekanne.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1142,
     "zielwort": "Kaffeekanne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1142_kaffeekanne.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1143,
     "zielwort": "Thermoskanne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1143_thermoskanne.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1144,
     "zielwort": "Flasche",
     "kategorie": "Haushalt",
     "datei": "raetsel/1144_flasche.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1145,
     "zielwort": "Trinkflasche",
     "kategorie": "Haushalt",
     "datei": "raetsel/1145_trinkflasche.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1146,
     "zielwort": "Besteck",
     "kategorie": "Haushalt",
     "datei": "raetsel/1146_besteck.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1147,
     "zielwort": "Messer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1147_messer.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1148,
     "zielwort": "Küchenmesser",
     "kategorie": "Haushalt",
     "datei": "raetsel/1148_küchenmesser.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1149,
     "zielwort": "Brotmesser",
     "kategorie": "Haushalt",
     "datei": "raetsel/1149_brotmesser.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1150,
     "zielwort": "Gemüsemesser",
     "kategorie": "Haushalt",
     "datei": "raetsel/1150_gemüsemesser.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1151,
     "zielwort": "Gabel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1151_gabel.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1152,
     "zielwort": "Löffel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1152_löffel.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1153,
     "zielwort": "Esslöffel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1153_esslöffel.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1154,
     "zielwort": "Teelöffel",
     "kategorie": "Haushalt",
     "datei": "raetsel/1154_teelöffel.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1155,
     "zielwort": "Suppenkelle",
     "kategorie": "Haushalt",
     "datei": "raetsel/1155_suppenkelle.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1156,
     "zielwort": "Schöpfkelle",
     "kategorie": "Haushalt",
     "datei": "raetsel/1156_schöpfkelle.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1157,
     "zielwort": "Pfannenwender",
     "kategorie": "Haushalt",
     "datei": "raetsel/1157_pfannenwender.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1158,
     "zielwort": "Schneebesen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1158_schneebesen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1159,
     "zielwort": "Nudelholz",
     "kategorie": "Haushalt",
     "datei": "raetsel/1159_nudelholz.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1160,
     "zielwort": "Schneidebrett",
     "kategorie": "Haushalt",
     "datei": "raetsel/1160_schneidebrett.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1161,
     "zielwort": "Sieb",
     "kategorie": "Haushalt",
     "datei": "raetsel/1161_sieb.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1162,
     "zielwort": "Küchensieb",
     "kategorie": "Haushalt",
     "datei": "raetsel/1162_küchensieb.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1163,
     "zielwort": "Nudelsieb",
     "kategorie": "Haushalt",
     "datei": "raetsel/1163_nudelsieb.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1164,
     "zielwort": "Reibe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1164_reibe.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1165,
     "zielwort": "Küchenreibe",
     "kategorie": "Haushalt",
     "datei": "raetsel/1165_küchenreibe.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1166,
     "zielwort": "Sparschäler",
     "kategorie": "Haushalt",
     "datei": "raetsel/1166_sparschäler.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1167,
     "zielwort": "Dosenöffner",
     "kategorie": "Haushalt",
     "datei": "raetsel/1167_dosenöffner.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1168,
     "zielwort": "Flaschenöffner",
     "kategorie": "Haushalt",
     "datei": "raetsel/1168_flaschenöffner.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1169,
     "zielwort": "Korkenzieher",
     "kategorie": "Haushalt",
     "datei": "raetsel/1169_korkenzieher.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1170,
     "zielwort": "Knoblauchpresse",
     "kategorie": "Haushalt",
     "datei": "raetsel/1170_knoblauchpresse.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1171,
     "zielwort": "Zitronenpresse",
     "kategorie": "Haushalt",
     "datei": "raetsel/1171_zitronenpresse.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1172,
     "zielwort": "Topf",
     "kategorie": "Haushalt",
     "datei": "raetsel/1172_topf.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1173,
     "zielwort": "Kochtopf",
     "kategorie": "Haushalt",
     "datei": "raetsel/1173_kochtopf.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1174,
     "zielwort": "Suppentopf",
     "kategorie": "Haushalt",
     "datei": "raetsel/1174_suppentopf.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1175,
     "zielwort": "Schnellkochtopf",
     "kategorie": "Haushalt",
     "datei": "raetsel/1175_schnellkochtopf.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1176,
@@ -8114,98 +8114,98 @@
     "zielwort": "Pfanne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1178_pfanne.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1179,
     "zielwort": "Bratpfanne",
     "kategorie": "Haushalt",
     "datei": "raetsel/1179_bratpfanne.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1180,
     "zielwort": "Auflaufform",
     "kategorie": "Haushalt",
     "datei": "raetsel/1180_auflaufform.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1181,
     "zielwort": "Backblech",
     "kategorie": "Haushalt",
     "datei": "raetsel/1181_backblech.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1182,
     "zielwort": "Springform",
     "kategorie": "Haushalt",
     "datei": "raetsel/1182_springform.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1183,
     "zielwort": "Kuchenform",
     "kategorie": "Haushalt",
     "datei": "raetsel/1183_kuchenform.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1184,
     "zielwort": "Geschirrtuch",
     "kategorie": "Haushalt",
     "datei": "raetsel/1184_geschirrtuch.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1185,
     "zielwort": "Topflappen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1185_topflappen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1187,
     "zielwort": "Schwamm",
     "kategorie": "Haushalt",
     "datei": "raetsel/1187_schwamm.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1189,
     "zielwort": "Lappen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1189_lappen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1190,
     "zielwort": "Putzlappen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1190_putzlappen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1191,
     "zielwort": "Besen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1191_besen.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1192,
     "zielwort": "Handfeger",
     "kategorie": "Haushalt",
     "datei": "raetsel/1192_handfeger.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1193,
     "zielwort": "Kehrblech",
     "kategorie": "Haushalt",
     "datei": "raetsel/1193_kehrblech.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1194,
@@ -8220,42 +8220,42 @@
     "zielwort": "Wischmopp",
     "kategorie": "Haushalt",
     "datei": "raetsel/1195_wischmopp.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1196,
     "zielwort": "Eimer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1196_eimer.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1197,
     "zielwort": "Putzeimer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1197_putzeimer.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1198,
     "zielwort": "Mülleimer",
     "kategorie": "Haushalt",
     "datei": "raetsel/1198_mülleimer.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1199,
     "zielwort": "Staubsauger",
     "kategorie": "Haushalt",
     "datei": "raetsel/1199_staubsauger.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1200,
     "zielwort": "Bügeleisen",
     "kategorie": "Haushalt",
     "datei": "raetsel/1200_bügeleisen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1201,
