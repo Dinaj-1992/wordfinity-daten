@@ -9664,14 +9664,14 @@
     "zielwort": "Arzt",
     "kategorie": "Berufe",
     "datei": "raetsel/1401_arzt.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1402,
     "zielwort": "Ärztin",
     "kategorie": "Berufe",
     "datei": "raetsel/1402_ärztin.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1403,
@@ -9685,21 +9685,21 @@
     "zielwort": "Kinderarzt",
     "kategorie": "Berufe",
     "datei": "raetsel/1404_kinderarzt.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1405,
     "zielwort": "Tierarzt",
     "kategorie": "Berufe",
     "datei": "raetsel/1405_tierarzt.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1406,
     "zielwort": "Augenarzt",
     "kategorie": "Berufe",
     "datei": "raetsel/1406_augenarzt.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1407,
@@ -9721,21 +9721,21 @@
     "zielwort": "Chirurg",
     "kategorie": "Berufe",
     "datei": "raetsel/1409_chirurg.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1410,
     "zielwort": "Orthopäde",
     "kategorie": "Berufe",
     "datei": "raetsel/1410_orthopäde.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1411,
     "zielwort": "Apotheker",
     "kategorie": "Berufe",
     "datei": "raetsel/1411_apotheker.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1412,
@@ -9749,21 +9749,21 @@
     "zielwort": "Krankenpfleger",
     "kategorie": "Berufe",
     "datei": "raetsel/1413_krankenpfleger.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1414,
     "zielwort": "Pfleger",
     "kategorie": "Berufe",
     "datei": "raetsel/1414_pfleger.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1415,
     "zielwort": "Altenpfleger",
     "kategorie": "Berufe",
     "datei": "raetsel/1415_altenpfleger.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1416,
@@ -9777,21 +9777,21 @@
     "zielwort": "Sanitäter",
     "kategorie": "Berufe",
     "datei": "raetsel/1417_sanitäter.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1418,
     "zielwort": "Notarzt",
     "kategorie": "Berufe",
     "datei": "raetsel/1418_notarzt.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1419,
     "zielwort": "Rettungssanitäter",
     "kategorie": "Berufe",
     "datei": "raetsel/1419_rettungssanitäter.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1420,
@@ -9812,7 +9812,7 @@
     "zielwort": "Logopäde",
     "kategorie": "Berufe",
     "datei": "raetsel/1422_logopäde.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1423,
@@ -9833,119 +9833,119 @@
     "zielwort": "Lehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1425_lehrer.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1426,
     "zielwort": "Lehrerin",
     "kategorie": "Berufe",
     "datei": "raetsel/1426_lehrerin.json",
-    "anzahl": 12685
+    "anzahl": 12686
   },
   {
     "id": 1427,
     "zielwort": "Grundschullehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1427_grundschullehrer.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1428,
     "zielwort": "Musiklehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1428_musiklehrer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1429,
     "zielwort": "Sportlehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1429_sportlehrer.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1430,
     "zielwort": "Fahrlehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1430_fahrlehrer.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1431,
     "zielwort": "Fluglehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1431_fluglehrer.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1432,
     "zielwort": "Reitlehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1432_reitlehrer.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1433,
     "zielwort": "Skilehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1433_skilehrer.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1434,
     "zielwort": "Schwimmlehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1434_schwimmlehrer.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1435,
     "zielwort": "Tanzlehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1435_tanzlehrer.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1436,
     "zielwort": "Erzieher",
     "kategorie": "Berufe",
     "datei": "raetsel/1436_erzieher.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1437,
     "zielwort": "Erzieherin",
     "kategorie": "Berufe",
     "datei": "raetsel/1437_erzieherin.json",
-    "anzahl": 12685
+    "anzahl": 12688
   },
   {
     "id": 1438,
     "zielwort": "Tagesmutter",
     "kategorie": "Berufe",
     "datei": "raetsel/1438_tagesmutter.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1439,
     "zielwort": "Professor",
     "kategorie": "Berufe",
     "datei": "raetsel/1439_professor.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1440,
     "zielwort": "Forscher",
     "kategorie": "Berufe",
     "datei": "raetsel/1440_forscher.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1441,
     "zielwort": "Wissenschaftler",
     "kategorie": "Berufe",
     "datei": "raetsel/1441_wissenschaftler.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1442,
@@ -9959,14 +9959,14 @@
     "zielwort": "Chemiker",
     "kategorie": "Berufe",
     "datei": "raetsel/1443_chemiker.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1444,
     "zielwort": "Physiker",
     "kategorie": "Berufe",
     "datei": "raetsel/1444_physiker.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1445,
@@ -9980,140 +9980,140 @@
     "zielwort": "Geologe",
     "kategorie": "Berufe",
     "datei": "raetsel/1446_geologe.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1447,
     "zielwort": "Archäologe",
     "kategorie": "Berufe",
     "datei": "raetsel/1447_archäologe.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1448,
     "zielwort": "Historiker",
     "kategorie": "Berufe",
     "datei": "raetsel/1448_historiker.json",
-    "anzahl": 12686
+    "anzahl": 12683
   },
   {
     "id": 1449,
     "zielwort": "Bibliothekar",
     "kategorie": "Berufe",
     "datei": "raetsel/1449_bibliothekar.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1450,
     "zielwort": "Archivar",
     "kategorie": "Berufe",
     "datei": "raetsel/1450_archivar.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1451,
     "zielwort": "Bäcker",
     "kategorie": "Berufe",
     "datei": "raetsel/1451_bäcker.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1452,
     "zielwort": "Konditor",
     "kategorie": "Berufe",
     "datei": "raetsel/1452_konditor.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1453,
     "zielwort": "Metzger",
     "kategorie": "Berufe",
     "datei": "raetsel/1453_metzger.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1454,
     "zielwort": "Fleischer",
     "kategorie": "Berufe",
     "datei": "raetsel/1454_fleischer.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1455,
     "zielwort": "Koch",
     "kategorie": "Berufe",
     "datei": "raetsel/1455_koch.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1456,
     "zielwort": "Küchenchef",
     "kategorie": "Berufe",
     "datei": "raetsel/1456_küchenchef.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1457,
     "zielwort": "Bäckermeister",
     "kategorie": "Berufe",
     "datei": "raetsel/1457_bäckermeister.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1458,
     "zielwort": "Kellner",
     "kategorie": "Berufe",
     "datei": "raetsel/1458_kellner.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1459,
     "zielwort": "Ober",
     "kategorie": "Berufe",
     "datei": "raetsel/1459_ober.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1460,
     "zielwort": "Bedienung",
     "kategorie": "Berufe",
     "datei": "raetsel/1460_bedienung.json",
-    "anzahl": 12685
+    "anzahl": 12688
   },
   {
     "id": 1461,
     "zielwort": "Barkeeper",
     "kategorie": "Berufe",
     "datei": "raetsel/1461_barkeeper.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1462,
     "zielwort": "Barista",
     "kategorie": "Berufe",
     "datei": "raetsel/1462_barista.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1463,
     "zielwort": "Eisverkäufer",
     "kategorie": "Berufe",
     "datei": "raetsel/1463_eisverkäufer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1464,
     "zielwort": "Kassierer",
     "kategorie": "Berufe",
     "datei": "raetsel/1464_kassierer.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1465,
     "zielwort": "Verkäufer",
     "kategorie": "Berufe",
     "datei": "raetsel/1465_verkäufer.json",
-    "anzahl": 12685
+    "anzahl": 12686
   },
   {
     "id": 1466,
@@ -10134,49 +10134,49 @@
     "zielwort": "Blumenhändler",
     "kategorie": "Berufe",
     "datei": "raetsel/1468_blumenhändler.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1469,
     "zielwort": "Florist",
     "kategorie": "Berufe",
     "datei": "raetsel/1469_florist.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1470,
     "zielwort": "Markthändler",
     "kategorie": "Berufe",
     "datei": "raetsel/1470_markthändler.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1471,
     "zielwort": "Tischler",
     "kategorie": "Berufe",
     "datei": "raetsel/1471_tischler.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1472,
     "zielwort": "Schreiner",
     "kategorie": "Berufe",
     "datei": "raetsel/1472_schreiner.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1473,
     "zielwort": "Zimmermann",
     "kategorie": "Berufe",
     "datei": "raetsel/1473_zimmermann.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1474,
     "zielwort": "Dachdecker",
     "kategorie": "Berufe",
     "datei": "raetsel/1474_dachdecker.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1475,
@@ -10190,7 +10190,7 @@
     "zielwort": "Maler",
     "kategorie": "Berufe",
     "datei": "raetsel/1476_maler.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1477,
@@ -10204,28 +10204,28 @@
     "zielwort": "Stuckateur",
     "kategorie": "Berufe",
     "datei": "raetsel/1478_stuckateur.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1479,
     "zielwort": "Fliesenleger",
     "kategorie": "Berufe",
     "datei": "raetsel/1479_fliesenleger.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1480,
     "zielwort": "Bodenleger",
     "kategorie": "Berufe",
     "datei": "raetsel/1480_bodenleger.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1481,
     "zielwort": "Klempner",
     "kategorie": "Berufe",
     "datei": "raetsel/1481_klempner.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1482,
@@ -10239,21 +10239,21 @@
     "zielwort": "Heizungsbauer",
     "kategorie": "Berufe",
     "datei": "raetsel/1483_heizungsbauer.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1484,
     "zielwort": "Elektriker",
     "kategorie": "Berufe",
     "datei": "raetsel/1484_elektriker.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1485,
     "zielwort": "Elektromeister",
     "kategorie": "Berufe",
     "datei": "raetsel/1485_elektromeister.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1486,
@@ -10274,7 +10274,7 @@
     "zielwort": "Schmied",
     "kategorie": "Berufe",
     "datei": "raetsel/1488_schmied.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1489,
@@ -10288,21 +10288,21 @@
     "zielwort": "Uhrmacher",
     "kategorie": "Berufe",
     "datei": "raetsel/1490_uhrmacher.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1491,
     "zielwort": "Mechaniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1491_mechaniker.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1492,
     "zielwort": "Automechaniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1492_automechaniker.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1493,
@@ -10324,35 +10324,35 @@
     "zielwort": "Zweiradmechaniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1495_zweiradmechaniker.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1496,
     "zielwort": "Landmaschinenmechaniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1496_landmaschinenmechaniker.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1497,
     "zielwort": "Glaser",
     "kategorie": "Berufe",
     "datei": "raetsel/1497_glaser.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1498,
     "zielwort": "Steinmetz",
     "kategorie": "Berufe",
     "datei": "raetsel/1498_steinmetz.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1499,
     "zielwort": "Töpfer",
     "kategorie": "Berufe",
     "datei": "raetsel/1499_töpfer.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1500,
@@ -10366,63 +10366,63 @@
     "zielwort": "Schneider",
     "kategorie": "Berufe",
     "datei": "raetsel/1501_schneider.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1503,
     "zielwort": "Modedesigner",
     "kategorie": "Berufe",
     "datei": "raetsel/1503_modedesigner.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1504,
     "zielwort": "Schuhmacher",
     "kategorie": "Berufe",
     "datei": "raetsel/1504_schuhmacher.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1505,
     "zielwort": "Schuster",
     "kategorie": "Berufe",
     "datei": "raetsel/1505_schuster.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1506,
     "zielwort": "Sattler",
     "kategorie": "Berufe",
     "datei": "raetsel/1506_sattler.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1507,
     "zielwort": "Polsterer",
     "kategorie": "Berufe",
     "datei": "raetsel/1507_polsterer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1508,
     "zielwort": "Raumausstatter",
     "kategorie": "Berufe",
     "datei": "raetsel/1508_raumausstatter.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1509,
     "zielwort": "Friseur",
     "kategorie": "Berufe",
     "datei": "raetsel/1509_friseur.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1510,
     "zielwort": "Friseurin",
     "kategorie": "Berufe",
     "datei": "raetsel/1510_friseurin.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1511,
@@ -10436,168 +10436,168 @@
     "zielwort": "Maskenbildner",
     "kategorie": "Berufe",
     "datei": "raetsel/1512_maskenbildner.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1513,
     "zielwort": "Visagist",
     "kategorie": "Berufe",
     "datei": "raetsel/1513_visagist.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1514,
     "zielwort": "Polizist",
     "kategorie": "Berufe",
     "datei": "raetsel/1514_polizist.json",
-    "anzahl": 12686
+    "anzahl": 12683
   },
   {
     "id": 1515,
     "zielwort": "Polizistin",
     "kategorie": "Berufe",
     "datei": "raetsel/1515_polizistin.json",
-    "anzahl": 12686
+    "anzahl": 12682
   },
   {
     "id": 1516,
     "zielwort": "Kommissar",
     "kategorie": "Berufe",
     "datei": "raetsel/1516_kommissar.json",
-    "anzahl": 12686
+    "anzahl": 12683
   },
   {
     "id": 1517,
     "zielwort": "Detektiv",
     "kategorie": "Berufe",
     "datei": "raetsel/1517_detektiv.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1518,
     "zielwort": "Feuerwehrmann",
     "kategorie": "Berufe",
     "datei": "raetsel/1518_feuerwehrmann.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1519,
     "zielwort": "Feuerwehrfrau",
     "kategorie": "Berufe",
     "datei": "raetsel/1519_feuerwehrfrau.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1520,
     "zielwort": "Rettungsschwimmer",
     "kategorie": "Berufe",
     "datei": "raetsel/1520_rettungsschwimmer.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1521,
     "zielwort": "Bademeister",
     "kategorie": "Berufe",
     "datei": "raetsel/1521_bademeister.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1522,
     "zielwort": "Bergretter",
     "kategorie": "Berufe",
     "datei": "raetsel/1522_bergretter.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1523,
     "zielwort": "Förster",
     "kategorie": "Berufe",
     "datei": "raetsel/1523_förster.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1524,
     "zielwort": "Jäger",
     "kategorie": "Berufe",
     "datei": "raetsel/1524_jäger.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1525,
     "zielwort": "Wildhüter",
     "kategorie": "Berufe",
     "datei": "raetsel/1525_wildhüter.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1526,
     "zielwort": "Gärtner",
     "kategorie": "Berufe",
     "datei": "raetsel/1526_gärtner.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1527,
     "zielwort": "Landschaftsgärtner",
     "kategorie": "Berufe",
     "datei": "raetsel/1527_landschaftsgärtner.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1528,
     "zielwort": "Bauer",
     "kategorie": "Berufe",
     "datei": "raetsel/1528_bauer.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1529,
     "zielwort": "Landwirt",
     "kategorie": "Berufe",
     "datei": "raetsel/1529_landwirt.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1530,
     "zielwort": "Winzer",
     "kategorie": "Berufe",
     "datei": "raetsel/1530_winzer.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1531,
     "zielwort": "Imker",
     "kategorie": "Berufe",
     "datei": "raetsel/1531_imker.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1532,
     "zielwort": "Schäfer",
     "kategorie": "Berufe",
     "datei": "raetsel/1532_schäfer.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1533,
     "zielwort": "Hirte",
     "kategorie": "Berufe",
     "datei": "raetsel/1533_hirte.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1534,
     "zielwort": "Pferdewirt",
     "kategorie": "Berufe",
     "datei": "raetsel/1534_pferdewirt.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1535,
     "zielwort": "Tierpfleger",
     "kategorie": "Berufe",
     "datei": "raetsel/1535_tierpfleger.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1536,
@@ -10611,70 +10611,70 @@
     "zielwort": "Seemann",
     "kategorie": "Berufe",
     "datei": "raetsel/1537_seemann.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1538,
     "zielwort": "Matrose",
     "kategorie": "Berufe",
     "datei": "raetsel/1538_matrose.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1539,
     "zielwort": "Kapitän",
     "kategorie": "Berufe",
     "datei": "raetsel/1539_kapitän.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1540,
     "zielwort": "Steuermann",
     "kategorie": "Berufe",
     "datei": "raetsel/1540_steuermann.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1541,
     "zielwort": "Lotse",
     "kategorie": "Berufe",
     "datei": "raetsel/1541_lotse.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1542,
     "zielwort": "Pilot",
     "kategorie": "Berufe",
     "datei": "raetsel/1542_pilot.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1543,
     "zielwort": "Kopilot",
     "kategorie": "Berufe",
     "datei": "raetsel/1543_kopilot.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1544,
     "zielwort": "Flugbegleiter",
     "kategorie": "Berufe",
     "datei": "raetsel/1544_flugbegleiter.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1545,
     "zielwort": "Stewardess",
     "kategorie": "Berufe",
     "datei": "raetsel/1545_stewardess.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1546,
     "zielwort": "Fluglotse",
     "kategorie": "Berufe",
     "datei": "raetsel/1546_fluglotse.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1547,
@@ -10688,21 +10688,21 @@
     "zielwort": "Schaffner",
     "kategorie": "Berufe",
     "datei": "raetsel/1548_schaffner.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1549,
     "zielwort": "Zugbegleiter",
     "kategorie": "Berufe",
     "datei": "raetsel/1549_zugbegleiter.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1550,
     "zielwort": "Busfahrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1550_busfahrer.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1551,
@@ -10724,105 +10724,105 @@
     "zielwort": "Fernfahrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1553_fernfahrer.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1554,
     "zielwort": "Chauffeur",
     "kategorie": "Berufe",
     "datei": "raetsel/1554_chauffeur.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1555,
     "zielwort": "Paketbote",
     "kategorie": "Berufe",
     "datei": "raetsel/1555_paketbote.json",
-    "anzahl": 12687
+    "anzahl": 12684
   },
   {
     "id": 1556,
     "zielwort": "Postbote",
     "kategorie": "Berufe",
     "datei": "raetsel/1556_postbote.json",
-    "anzahl": 12687
+    "anzahl": 12684
   },
   {
     "id": 1557,
     "zielwort": "Briefträger",
     "kategorie": "Berufe",
     "datei": "raetsel/1557_briefträger.json",
-    "anzahl": 12687
+    "anzahl": 12683
   },
   {
     "id": 1558,
     "zielwort": "Kurier",
     "kategorie": "Berufe",
     "datei": "raetsel/1558_kurier.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1559,
     "zielwort": "Müllmann",
     "kategorie": "Berufe",
     "datei": "raetsel/1559_müllmann.json",
-    "anzahl": 12687
+    "anzahl": 12684
   },
   {
     "id": 1560,
     "zielwort": "Straßenkehrer",
     "kategorie": "Berufe",
     "datei": "raetsel/1560_straßenkehrer.json",
-    "anzahl": 12687
+    "anzahl": 12684
   },
   {
     "id": 1561,
     "zielwort": "Schornsteinfeger",
     "kategorie": "Berufe",
     "datei": "raetsel/1561_schornsteinfeger.json",
-    "anzahl": 12687
+    "anzahl": 12683
   },
   {
     "id": 1562,
     "zielwort": "Gebäudereiniger",
     "kategorie": "Berufe",
     "datei": "raetsel/1562_gebäudereiniger.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1563,
     "zielwort": "Fensterputzer",
     "kategorie": "Berufe",
     "datei": "raetsel/1563_fensterputzer.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1564,
     "zielwort": "Hausmeister",
     "kategorie": "Berufe",
     "datei": "raetsel/1564_hausmeister.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1565,
     "zielwort": "Gärtnermeister",
     "kategorie": "Berufe",
     "datei": "raetsel/1565_gärtnermeister.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1566,
     "zielwort": "Gartenbauer",
     "kategorie": "Berufe",
     "datei": "raetsel/1566_gartenbauer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1567,
     "zielwort": "Bauarbeiter",
     "kategorie": "Berufe",
     "datei": "raetsel/1567_bauarbeiter.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1568,
@@ -10843,7 +10843,7 @@
     "zielwort": "Architekt",
     "kategorie": "Berufe",
     "datei": "raetsel/1570_architekt.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1571,
@@ -10857,28 +10857,28 @@
     "zielwort": "Ingenieur",
     "kategorie": "Berufe",
     "datei": "raetsel/1572_ingenieur.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1573,
     "zielwort": "Techniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1573_techniker.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1574,
     "zielwort": "Programmierer",
     "kategorie": "Berufe",
     "datei": "raetsel/1574_programmierer.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1575,
     "zielwort": "Informatiker",
     "kategorie": "Berufe",
     "datei": "raetsel/1575_informatiker.json",
-    "anzahl": 12687
+    "anzahl": 12684
   },
   {
     "id": 1576,
@@ -10892,168 +10892,168 @@
     "zielwort": "Grafiker",
     "kategorie": "Berufe",
     "datei": "raetsel/1577_grafiker.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1578,
     "zielwort": "Fotograf",
     "kategorie": "Berufe",
     "datei": "raetsel/1578_fotograf.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1579,
     "zielwort": "Kameramann",
     "kategorie": "Berufe",
     "datei": "raetsel/1579_kameramann.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1580,
     "zielwort": "Tontechniker",
     "kategorie": "Berufe",
     "datei": "raetsel/1580_tontechniker.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1581,
     "zielwort": "Journalist",
     "kategorie": "Berufe",
     "datei": "raetsel/1581_journalist.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1582,
     "zielwort": "Reporter",
     "kategorie": "Berufe",
     "datei": "raetsel/1582_reporter.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1583,
     "zielwort": "Nachrichtensprecher",
     "kategorie": "Berufe",
     "datei": "raetsel/1583_nachrichtensprecher.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1584,
     "zielwort": "Moderator",
     "kategorie": "Berufe",
     "datei": "raetsel/1584_moderator.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1585,
     "zielwort": "Redakteur",
     "kategorie": "Berufe",
     "datei": "raetsel/1585_redakteur.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1586,
     "zielwort": "Autor",
     "kategorie": "Berufe",
     "datei": "raetsel/1586_autor.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1587,
     "zielwort": "Schriftsteller",
     "kategorie": "Berufe",
     "datei": "raetsel/1587_schriftsteller.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1588,
     "zielwort": "Dichter",
     "kategorie": "Berufe",
     "datei": "raetsel/1588_dichter.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1589,
     "zielwort": "Übersetzer",
     "kategorie": "Berufe",
     "datei": "raetsel/1589_übersetzer.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1590,
     "zielwort": "Dolmetscher",
     "kategorie": "Berufe",
     "datei": "raetsel/1590_dolmetscher.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1591,
     "zielwort": "Musiker",
     "kategorie": "Berufe",
     "datei": "raetsel/1591_musiker.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1592,
     "zielwort": "Sänger",
     "kategorie": "Berufe",
     "datei": "raetsel/1592_sänger.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1593,
     "zielwort": "Dirigent",
     "kategorie": "Berufe",
     "datei": "raetsel/1593_dirigent.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1594,
     "zielwort": "Komponist",
     "kategorie": "Berufe",
     "datei": "raetsel/1594_komponist.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1595,
     "zielwort": "Schauspieler",
     "kategorie": "Berufe",
     "datei": "raetsel/1595_schauspieler.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1596,
     "zielwort": "Regisseur",
     "kategorie": "Berufe",
     "datei": "raetsel/1596_regisseur.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1597,
     "zielwort": "Tänzer",
     "kategorie": "Berufe",
     "datei": "raetsel/1597_tänzer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1598,
     "zielwort": "Artist",
     "kategorie": "Berufe",
     "datei": "raetsel/1598_artist.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1599,
     "zielwort": "Zirkusdirektor",
     "kategorie": "Berufe",
     "datei": "raetsel/1599_zirkusdirektor.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1600,
     "zielwort": "Clown",
     "kategorie": "Berufe",
     "datei": "raetsel/1600_clown.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1601,
