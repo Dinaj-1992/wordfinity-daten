@@ -5572,126 +5572,126 @@
     "zielwort": "Hose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0801_hose.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 802,
     "zielwort": "Jeans",
     "kategorie": "Kleidung",
     "datei": "raetsel/0802_jeans.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 803,
     "zielwort": "Stoffhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0803_stoffhose.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 804,
     "zielwort": "Cordhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0804_cordhose.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 805,
     "zielwort": "Jogginghose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0805_jogginghose.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 806,
     "zielwort": "Trainingshose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0806_trainingshose.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 807,
     "zielwort": "Sporthose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0807_sporthose.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 809,
     "zielwort": "Shorts",
     "kategorie": "Kleidung",
     "datei": "raetsel/0809_shorts.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 811,
     "zielwort": "Leggings",
     "kategorie": "Kleidung",
     "datei": "raetsel/0811_leggings.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 812,
     "zielwort": "Strumpfhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0812_strumpfhose.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 813,
     "zielwort": "Latzhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0813_latzhose.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 814,
     "zielwort": "Regenhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0814_regenhose.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 815,
     "zielwort": "Schneehose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0815_schneehose.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 816,
     "zielwort": "Skihose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0816_skihose.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 817,
     "zielwort": "Wanderhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0817_wanderhose.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 818,
     "zielwort": "Arbeitshose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0818_arbeitshose.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 819,
     "zielwort": "Anzughose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0819_anzughose.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 820,
     "zielwort": "Bundfaltenhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0820_bundfaltenhose.json",
-    "anzahl": 12687,
+    "anzahl": 12690,
     "zielwort_entfernt": true
   },
   {
@@ -5699,7 +5699,7 @@
     "zielwort": "Hemd",
     "kategorie": "Kleidung",
     "datei": "raetsel/0821_hemd.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 822,
@@ -5714,7 +5714,7 @@
     "zielwort": "Freizeithemd",
     "kategorie": "Kleidung",
     "datei": "raetsel/0823_freizeithemd.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 824,
@@ -5729,7 +5729,7 @@
     "zielwort": "Jeanshemd",
     "kategorie": "Kleidung",
     "datei": "raetsel/0825_jeanshemd.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 826,
@@ -5744,28 +5744,28 @@
     "zielwort": "Poloshirt",
     "kategorie": "Kleidung",
     "datei": "raetsel/0827_poloshirt.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 828,
     "zielwort": "Langarmshirt",
     "kategorie": "Kleidung",
     "datei": "raetsel/0828_langarmshirt.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 829,
     "zielwort": "Sweatshirt",
     "kategorie": "Kleidung",
     "datei": "raetsel/0829_sweatshirt.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 830,
     "zielwort": "Top",
     "kategorie": "Kleidung",
     "datei": "raetsel/0830_top.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 831,
@@ -5780,7 +5780,7 @@
     "zielwort": "Bluse",
     "kategorie": "Kleidung",
     "datei": "raetsel/0832_bluse.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 833,
@@ -5795,35 +5795,35 @@
     "zielwort": "Pullover",
     "kategorie": "Kleidung",
     "datei": "raetsel/0834_pullover.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 835,
     "zielwort": "Strickpullover",
     "kategorie": "Kleidung",
     "datei": "raetsel/0835_strickpullover.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 836,
     "zielwort": "Rollkragenpullover",
     "kategorie": "Kleidung",
     "datei": "raetsel/0836_rollkragenpullover.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 837,
     "zielwort": "Kapuzenpullover",
     "kategorie": "Kleidung",
     "datei": "raetsel/0837_kapuzenpullover.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 838,
     "zielwort": "Hoodie",
     "kategorie": "Kleidung",
     "datei": "raetsel/0838_hoodie.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 839,
@@ -5838,42 +5838,42 @@
     "zielwort": "Strickjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0840_strickjacke.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 841,
     "zielwort": "Cardigan",
     "kategorie": "Kleidung",
     "datei": "raetsel/0841_cardigan.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 842,
     "zielwort": "Weste",
     "kategorie": "Kleidung",
     "datei": "raetsel/0842_weste.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 843,
     "zielwort": "Strickweste",
     "kategorie": "Kleidung",
     "datei": "raetsel/0843_strickweste.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 844,
     "zielwort": "Daunenweste",
     "kategorie": "Kleidung",
     "datei": "raetsel/0844_daunenweste.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 846,
     "zielwort": "Warnweste",
     "kategorie": "Kleidung",
     "datei": "raetsel/0846_warnweste.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 847,
@@ -5888,434 +5888,434 @@
     "zielwort": "Jacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0848_jacke.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 849,
     "zielwort": "Winterjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0849_winterjacke.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 850,
     "zielwort": "Sommerjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0850_sommerjacke.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 851,
     "zielwort": "Übergangsjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0851_übergangsjacke.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 852,
     "zielwort": "Regenjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0852_regenjacke.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 853,
     "zielwort": "Windjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0853_windjacke.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 854,
     "zielwort": "Fleecejacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0854_fleecejacke.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 855,
     "zielwort": "Daunenjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0855_daunenjacke.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 856,
     "zielwort": "Lederjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0856_lederjacke.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 857,
     "zielwort": "Jeansjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0857_jeansjacke.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 858,
     "zielwort": "Bomberjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0858_bomberjacke.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 859,
     "zielwort": "Steppjacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0859_steppjacke.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 860,
     "zielwort": "Skijacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0860_skijacke.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 861,
     "zielwort": "Softshelljacke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0861_softshelljacke.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 862,
     "zielwort": "Anorak",
     "kategorie": "Kleidung",
     "datei": "raetsel/0862_anorak.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 863,
     "zielwort": "Parka",
     "kategorie": "Kleidung",
     "datei": "raetsel/0863_parka.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 864,
     "zielwort": "Mantel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0864_mantel.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 865,
     "zielwort": "Wintermantel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0865_wintermantel.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 866,
     "zielwort": "Regenmantel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0866_regenmantel.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 867,
     "zielwort": "Trenchcoat",
     "kategorie": "Kleidung",
     "datei": "raetsel/0867_trenchcoat.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 868,
     "zielwort": "Wollmantel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0868_wollmantel.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 869,
     "zielwort": "Bademantel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0869_bademantel.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 870,
     "zielwort": "Morgenmantel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0870_morgenmantel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 871,
     "zielwort": "Umhang",
     "kategorie": "Kleidung",
     "datei": "raetsel/0871_umhang.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 872,
     "zielwort": "Cape",
     "kategorie": "Kleidung",
     "datei": "raetsel/0872_cape.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 873,
     "zielwort": "Poncho",
     "kategorie": "Kleidung",
     "datei": "raetsel/0873_poncho.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 874,
     "zielwort": "Kleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0874_kleid.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 875,
     "zielwort": "Sommerkleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0875_sommerkleid.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 876,
     "zielwort": "Winterkleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0876_winterkleid.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 877,
     "zielwort": "Strickkleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0877_strickkleid.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 878,
     "zielwort": "Abendkleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0878_abendkleid.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 879,
     "zielwort": "Ballkleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0879_ballkleid.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 880,
     "zielwort": "Brautkleid",
     "kategorie": "Kleidung",
     "datei": "raetsel/0880_brautkleid.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 881,
     "zielwort": "Dirndl",
     "kategorie": "Kleidung",
     "datei": "raetsel/0881_dirndl.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 882,
     "zielwort": "Tracht",
     "kategorie": "Kleidung",
     "datei": "raetsel/0882_tracht.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 883,
     "zielwort": "Lederhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0883_lederhose.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 884,
     "zielwort": "Rock",
     "kategorie": "Kleidung",
     "datei": "raetsel/0884_rock.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 885,
     "zielwort": "Minirock",
     "kategorie": "Kleidung",
     "datei": "raetsel/0885_minirock.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 886,
     "zielwort": "Faltenrock",
     "kategorie": "Kleidung",
     "datei": "raetsel/0886_faltenrock.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 887,
     "zielwort": "Jeansrock",
     "kategorie": "Kleidung",
     "datei": "raetsel/0887_jeansrock.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 888,
     "zielwort": "Anzug",
     "kategorie": "Kleidung",
     "datei": "raetsel/0888_anzug.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 889,
     "zielwort": "Smoking",
     "kategorie": "Kleidung",
     "datei": "raetsel/0889_smoking.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 890,
     "zielwort": "Frack",
     "kategorie": "Kleidung",
     "datei": "raetsel/0890_frack.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 891,
     "zielwort": "Sakko",
     "kategorie": "Kleidung",
     "datei": "raetsel/0891_sakko.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 892,
     "zielwort": "Blazer",
     "kategorie": "Kleidung",
     "datei": "raetsel/0892_blazer.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 893,
     "zielwort": "Kostüm",
     "kategorie": "Kleidung",
     "datei": "raetsel/0893_kostüm.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 894,
     "zielwort": "Hosenanzug",
     "kategorie": "Kleidung",
     "datei": "raetsel/0894_hosenanzug.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 895,
     "zielwort": "Overalls",
     "kategorie": "Kleidung",
     "datei": "raetsel/0895_overalls.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 896,
     "zielwort": "Strampler",
     "kategorie": "Kleidung",
     "datei": "raetsel/0896_strampler.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 897,
     "zielwort": "Schlafanzug",
     "kategorie": "Kleidung",
     "datei": "raetsel/0897_schlafanzug.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 898,
     "zielwort": "Pyjama",
     "kategorie": "Kleidung",
     "datei": "raetsel/0898_pyjama.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 899,
     "zielwort": "Nachthemd",
     "kategorie": "Kleidung",
     "datei": "raetsel/0899_nachthemd.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 900,
     "zielwort": "Unterhemd",
     "kategorie": "Kleidung",
     "datei": "raetsel/0900_unterhemd.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 901,
     "zielwort": "Unterhose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0901_unterhose.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 902,
     "zielwort": "Socke",
     "kategorie": "Kleidung",
     "datei": "raetsel/0902_socke.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 903,
     "zielwort": "Kniestrumpf",
     "kategorie": "Kleidung",
     "datei": "raetsel/0903_kniestrumpf.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 904,
     "zielwort": "Strumpf",
     "kategorie": "Kleidung",
     "datei": "raetsel/0904_strumpf.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 908,
     "zielwort": "Stulpe",
     "kategorie": "Kleidung",
     "datei": "raetsel/0908_stulpe.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 909,
     "zielwort": "Badehose",
     "kategorie": "Kleidung",
     "datei": "raetsel/0909_badehose.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 910,
     "zielwort": "Badeanzug",
     "kategorie": "Kleidung",
     "datei": "raetsel/0910_badeanzug.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 911,
     "zielwort": "Bikini",
     "kategorie": "Kleidung",
     "datei": "raetsel/0911_bikini.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 912,
     "zielwort": "Badekappe",
     "kategorie": "Kleidung",
     "datei": "raetsel/0912_badekappe.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 913,
@@ -6336,224 +6336,224 @@
     "zielwort": "Trainingsanzug",
     "kategorie": "Kleidung",
     "datei": "raetsel/0915_trainingsanzug.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 917,
     "zielwort": "Turnanzug",
     "kategorie": "Kleidung",
     "datei": "raetsel/0917_turnanzug.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 918,
     "zielwort": "Schuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0918_schuh.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 919,
     "zielwort": "Halbschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0919_halbschuh.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 920,
     "zielwort": "Turnschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0920_turnschuh.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 921,
     "zielwort": "Sneaker",
     "kategorie": "Kleidung",
     "datei": "raetsel/0921_sneaker.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 922,
     "zielwort": "Laufschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0922_laufschuh.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 923,
     "zielwort": "Wanderschuhe",
     "kategorie": "Kleidung",
     "datei": "raetsel/0923_wanderschuhe.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 924,
     "zielwort": "Bergschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0924_bergschuh.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 925,
     "zielwort": "Arbeitsschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0925_arbeitsschuh.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 926,
     "zielwort": "Gummistiefel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0926_gummistiefel.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 927,
     "zielwort": "Stiefel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0927_stiefel.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 928,
     "zielwort": "Winterstiefel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0928_winterstiefel.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 929,
     "zielwort": "Reitstiefel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0929_reitstiefel.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 930,
     "zielwort": "Stiefelette",
     "kategorie": "Kleidung",
     "datei": "raetsel/0930_stiefelette.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 931,
     "zielwort": "Sandale",
     "kategorie": "Kleidung",
     "datei": "raetsel/0931_sandale.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 932,
     "zielwort": "Sandalette",
     "kategorie": "Kleidung",
     "datei": "raetsel/0932_sandalette.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 933,
     "zielwort": "Flipflop",
     "kategorie": "Kleidung",
     "datei": "raetsel/0933_flipflop.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 935,
     "zielwort": "Hausschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0935_hausschuh.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 936,
     "zielwort": "Pantoffel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0936_pantoffel.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 937,
     "zielwort": "Ballerina",
     "kategorie": "Kleidung",
     "datei": "raetsel/0937_ballerina.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 938,
     "zielwort": "Pumps",
     "kategorie": "Kleidung",
     "datei": "raetsel/0938_pumps.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 940,
     "zielwort": "Lederschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0940_lederschuh.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 941,
     "zielwort": "Holzschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0941_holzschuh.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 942,
     "zielwort": "Schlittschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0942_schlittschuh.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 943,
     "zielwort": "Rollschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0943_rollschuh.json",
-    "anzahl": 12687
+    "anzahl": 12696
   },
   {
     "id": 944,
     "zielwort": "Skischuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0944_skischuh.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 945,
     "zielwort": "Fußballschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0945_fußballschuh.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 946,
     "zielwort": "Kletterschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0946_kletterschuh.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 947,
     "zielwort": "Schnürsenkel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0947_schnürsenkel.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 948,
     "zielwort": "Einlegesohle",
     "kategorie": "Kleidung",
     "datei": "raetsel/0948_einlegesohle.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 949,
     "zielwort": "Schuhsohle",
     "kategorie": "Kleidung",
     "datei": "raetsel/0949_schuhsohle.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 950,
@@ -6568,98 +6568,98 @@
     "zielwort": "Mütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0951_mütze.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 952,
     "zielwort": "Wollmütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0952_wollmütze.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 953,
     "zielwort": "Strickmütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0953_strickmütze.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 954,
     "zielwort": "Pudelmütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0954_pudelmütze.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 955,
     "zielwort": "Bommelmütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0955_bommelmütze.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 957,
     "zielwort": "Kappe",
     "kategorie": "Kleidung",
     "datei": "raetsel/0957_kappe.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 958,
     "zielwort": "Basecap",
     "kategorie": "Kleidung",
     "datei": "raetsel/0958_basecap.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 959,
     "zielwort": "Schirmmütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0959_schirmmütze.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 960,
     "zielwort": "Baskenmütze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0960_baskenmütze.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 961,
     "zielwort": "Hut",
     "kategorie": "Kleidung",
     "datei": "raetsel/0961_hut.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 962,
     "zielwort": "Strohhut",
     "kategorie": "Kleidung",
     "datei": "raetsel/0962_strohhut.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 963,
     "zielwort": "Sonnenhut",
     "kategorie": "Kleidung",
     "datei": "raetsel/0963_sonnenhut.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 964,
     "zielwort": "Filzhut",
     "kategorie": "Kleidung",
     "datei": "raetsel/0964_filzhut.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 965,
     "zielwort": "Zylinder",
     "kategorie": "Kleidung",
     "datei": "raetsel/0965_zylinder.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 966,
@@ -6674,28 +6674,28 @@
     "zielwort": "Sombrero",
     "kategorie": "Kleidung",
     "datei": "raetsel/0967_sombrero.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 968,
     "zielwort": "Cowboyhut",
     "kategorie": "Kleidung",
     "datei": "raetsel/0968_cowboyhut.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 969,
     "zielwort": "Kopftuch",
     "kategorie": "Kleidung",
     "datei": "raetsel/0969_kopftuch.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 970,
     "zielwort": "Stirnband",
     "kategorie": "Kleidung",
     "datei": "raetsel/0970_stirnband.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 971,
@@ -6709,28 +6709,28 @@
     "zielwort": "Schal",
     "kategorie": "Kleidung",
     "datei": "raetsel/0972_schal.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 973,
     "zielwort": "Wollschal",
     "kategorie": "Kleidung",
     "datei": "raetsel/0973_wollschal.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 974,
     "zielwort": "Seidenschal",
     "kategorie": "Kleidung",
     "datei": "raetsel/0974_seidenschal.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 975,
     "zielwort": "Halstuch",
     "kategorie": "Kleidung",
     "datei": "raetsel/0975_halstuch.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 976,
@@ -6745,147 +6745,147 @@
     "zielwort": "Krawatte",
     "kategorie": "Kleidung",
     "datei": "raetsel/0977_krawatte.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 978,
     "zielwort": "Schlips",
     "kategorie": "Kleidung",
     "datei": "raetsel/0978_schlips.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 979,
     "zielwort": "Fliege",
     "kategorie": "Kleidung",
     "datei": "raetsel/0979_fliege.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 980,
     "zielwort": "Handschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0980_handschuh.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 981,
     "zielwort": "Fäustling",
     "kategorie": "Kleidung",
     "datei": "raetsel/0981_fäustling.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 984,
     "zielwort": "Lederhandschuh",
     "kategorie": "Kleidung",
     "datei": "raetsel/0984_lederhandschuh.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 986,
     "zielwort": "Gürtel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0986_gürtel.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 987,
     "zielwort": "Ledergürtel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0987_ledergürtel.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 988,
     "zielwort": "Gürtelschnalle",
     "kategorie": "Kleidung",
     "datei": "raetsel/0988_gürtelschnalle.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 989,
     "zielwort": "Hosenträger",
     "kategorie": "Kleidung",
     "datei": "raetsel/0989_hosenträger.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 990,
     "zielwort": "Schürze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0990_schürze.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 991,
     "zielwort": "Kochschürze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0991_kochschürze.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 992,
     "zielwort": "Lätzchen",
     "kategorie": "Kleidung",
     "datei": "raetsel/0992_lätzchen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 993,
     "zielwort": "Kragen",
     "kategorie": "Kleidung",
     "datei": "raetsel/0993_kragen.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 994,
     "zielwort": "Ärmel",
     "kategorie": "Kleidung",
     "datei": "raetsel/0994_ärmel.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 995,
     "zielwort": "Kapuze",
     "kategorie": "Kleidung",
     "datei": "raetsel/0995_kapuze.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 996,
     "zielwort": "Knopf",
     "kategorie": "Kleidung",
     "datei": "raetsel/0996_knopf.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 997,
     "zielwort": "Reißverschluss",
     "kategorie": "Kleidung",
     "datei": "raetsel/0997_reißverschluss.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 998,
     "zielwort": "Tasche",
     "kategorie": "Kleidung",
     "datei": "raetsel/0998_tasche.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 999,
     "zielwort": "Hosentasche",
     "kategorie": "Kleidung",
     "datei": "raetsel/0999_hosentasche.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1000,
     "zielwort": "Brusttasche",
     "kategorie": "Kleidung",
     "datei": "raetsel/1000_brusttasche.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1001,
