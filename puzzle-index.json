@@ -2797,154 +2797,154 @@
     "zielwort": "Baum",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0401_baum.json",
-    "anzahl": 12701
+    "anzahl": 12653
   },
   {
     "id": 402,
     "zielwort": "Strauch",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0402_strauch.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 403,
     "zielwort": "Busch",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0403_busch.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 404,
     "zielwort": "Blume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0404_blume.json",
-    "anzahl": 12703
+    "anzahl": 12655
   },
   {
     "id": 405,
     "zielwort": "Pflanze",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0405_pflanze.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 406,
     "zielwort": "Gras",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0406_gras.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 407,
     "zielwort": "Wiese",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0407_wiese.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 408,
     "zielwort": "Rasen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0408_rasen.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 409,
     "zielwort": "Moos",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0409_moos.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 410,
     "zielwort": "Farn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0410_farn.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 411,
     "zielwort": "Alge",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0411_alge.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 412,
     "zielwort": "Schilf",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0412_schilf.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 413,
     "zielwort": "Bambus",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0413_bambus.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 414,
     "zielwort": "Kaktus",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0414_kaktus.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 415,
     "zielwort": "Palme",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0415_palme.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 416,
     "zielwort": "Nadelbaum",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0416_nadelbaum.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 417,
     "zielwort": "Laubbaum",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0417_laubbaum.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 418,
     "zielwort": "Eiche",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0418_eiche.json",
-    "anzahl": 12703
+    "anzahl": 12654
   },
   {
     "id": 419,
     "zielwort": "Buche",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0419_buche.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 420,
     "zielwort": "Birke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0420_birke.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 421,
     "zielwort": "Tanne",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0421_tanne.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 422,
     "zielwort": "Fichte",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0422_fichte.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 423,
@@ -2959,35 +2959,35 @@
     "zielwort": "Lärche",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0424_lärche.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 425,
     "zielwort": "Ahorn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0425_ahorn.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 426,
     "zielwort": "Kastanie",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0426_kastanie.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 427,
     "zielwort": "Linde",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0427_linde.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 428,
     "zielwort": "Weide",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0428_weide.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 429,
@@ -3002,7 +3002,7 @@
     "zielwort": "Pappel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0430_pappel.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 431,
@@ -3041,14 +3041,14 @@
     "zielwort": "Rose",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0436_rose.json",
-    "anzahl": 12701
+    "anzahl": 12653
   },
   {
     "id": 437,
     "zielwort": "Tulpe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0437_tulpe.json",
-    "anzahl": 12704
+    "anzahl": 12656
   },
   {
     "id": 438,
@@ -3063,49 +3063,49 @@
     "zielwort": "Osterglocke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0439_osterglocke.json",
-    "anzahl": 12701
+    "anzahl": 12653
   },
   {
     "id": 440,
     "zielwort": "Sonnenblume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0440_sonnenblume.json",
-    "anzahl": 12702
+    "anzahl": 12654
   },
   {
     "id": 441,
     "zielwort": "Gänseblümchen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0441_gänseblümchen.json",
-    "anzahl": 12703
+    "anzahl": 12655
   },
   {
     "id": 442,
     "zielwort": "Löwenzahn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0442_löwenzahn.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 443,
     "zielwort": "Mohnblume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0443_mohnblume.json",
-    "anzahl": 12701
+    "anzahl": 12653
   },
   {
     "id": 444,
     "zielwort": "Kornblume",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0444_kornblume.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 445,
     "zielwort": "Veilchen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0445_veilchen.json",
-    "anzahl": 12701
+    "anzahl": 12653
   },
   {
     "id": 446,
@@ -3120,14 +3120,14 @@
     "zielwort": "Schneeglöckchen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0447_schneeglöckchen.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 448,
     "zielwort": "Krokus",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0448_krokus.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 449,
@@ -3142,28 +3142,28 @@
     "zielwort": "Lilie",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0450_lilie.json",
-    "anzahl": 12702
+    "anzahl": 12654
   },
   {
     "id": 451,
     "zielwort": "Orchidee",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0451_orchidee.json",
-    "anzahl": 12703
+    "anzahl": 12655
   },
   {
     "id": 452,
     "zielwort": "Nelke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0452_nelke.json",
-    "anzahl": 12702
+    "anzahl": 12654
   },
   {
     "id": 453,
     "zielwort": "Geranie",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0453_geranie.json",
-    "anzahl": 12704
+    "anzahl": 12656
   },
   {
     "id": 454,
@@ -3178,217 +3178,217 @@
     "zielwort": "Lavendel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0455_lavendel.json",
-    "anzahl": 12704
+    "anzahl": 12656
   },
   {
     "id": 456,
     "zielwort": "Distel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0456_distel.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 457,
     "zielwort": "Brennnessel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0457_brennnessel.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 458,
     "zielwort": "Klee",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0458_klee.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 459,
     "zielwort": "Efeu",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0459_efeu.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 460,
     "zielwort": "Seerose",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0460_seerose.json",
-    "anzahl": 12703
+    "anzahl": 12655
   },
   {
     "id": 461,
     "zielwort": "Blatt",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0461_blatt.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 462,
     "zielwort": "Blüte",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0462_blüte.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 463,
     "zielwort": "Knospe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0463_knospe.json",
-    "anzahl": 12691
+    "anzahl": 12643
   },
   {
     "id": 464,
     "zielwort": "Stiel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0464_stiel.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 465,
     "zielwort": "Stängel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0465_stängel.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 466,
     "zielwort": "Zweig",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0466_zweig.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 467,
     "zielwort": "Ast",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0467_ast.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 468,
     "zielwort": "Stamm",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0468_stamm.json",
-    "anzahl": 12689
+    "anzahl": 12641
   },
   {
     "id": 469,
     "zielwort": "Baumstamm",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0469_baumstamm.json",
-    "anzahl": 12691
+    "anzahl": 12643
   },
   {
     "id": 470,
     "zielwort": "Rinde",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0470_rinde.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 471,
     "zielwort": "Wurzel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0471_wurzel.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 472,
     "zielwort": "Krone",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0472_krone.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 473,
     "zielwort": "Baumkrone",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0473_baumkrone.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 474,
     "zielwort": "Tannenzapfen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0474_tannenzapfen.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 475,
     "zielwort": "Eichel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0475_eichel.json",
-    "anzahl": 12693
+    "anzahl": 12644
   },
   {
     "id": 476,
     "zielwort": "Nadel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0476_nadel.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 477,
     "zielwort": "Dorn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0477_dorn.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 478,
     "zielwort": "Stachel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0478_stachel.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 479,
     "zielwort": "Pollen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0479_pollen.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 480,
     "zielwort": "Samen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0480_samen.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 481,
     "zielwort": "Wald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0481_wald.json",
-    "anzahl": 12702
+    "anzahl": 12654
   },
   {
     "id": 482,
     "zielwort": "Regenwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0482_regenwald.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 483,
     "zielwort": "Urwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0483_urwald.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 484,
     "zielwort": "Nadelwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0484_nadelwald.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 485,
     "zielwort": "Laubwald",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0485_laubwald.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 486,
@@ -3419,161 +3419,161 @@
     "zielwort": "Moor",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0489_moor.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 490,
     "zielwort": "Sumpf",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0490_sumpf.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 491,
     "zielwort": "Steppe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0491_steppe.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 492,
     "zielwort": "Savanne",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0492_savanne.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 493,
     "zielwort": "Wüste",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0493_wüste.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 494,
     "zielwort": "Oase",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0494_oase.json",
-    "anzahl": 12689
+    "anzahl": 12641
   },
   {
     "id": 495,
     "zielwort": "Düne",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0495_düne.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 496,
     "zielwort": "Sanddüne",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0496_sanddüne.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 497,
     "zielwort": "Berg",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0497_berg.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 498,
     "zielwort": "Gebirge",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0498_gebirge.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 499,
     "zielwort": "Hügel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0499_hügel.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 500,
     "zielwort": "Gipfel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0500_gipfel.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 501,
     "zielwort": "Berggipfel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0501_berggipfel.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 502,
     "zielwort": "Fels",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0502_fels.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 503,
     "zielwort": "Felsen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0503_felsen.json",
-    "anzahl": 12691
+    "anzahl": 12643
   },
   {
     "id": 504,
     "zielwort": "Stein",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0504_stein.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 505,
     "zielwort": "Kiesel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0505_kiesel.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 506,
     "zielwort": "Kieselstein",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0506_kieselstein.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 507,
     "zielwort": "Findling",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0507_findling.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 508,
     "zielwort": "Höhle",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0508_höhle.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 509,
     "zielwort": "Tropfsteinhöhle",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0509_tropfsteinhöhle.json",
-    "anzahl": 12690
+    "anzahl": 12642
   },
   {
     "id": 510,
     "zielwort": "Schlucht",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0510_schlucht.json",
-    "anzahl": 12690
+    "anzahl": 12642
   },
   {
     "id": 511,
     "zielwort": "Tal",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0511_tal.json",
-    "anzahl": 12691
+    "anzahl": 12643
   },
   {
     "id": 512,
@@ -3588,105 +3588,105 @@
     "zielwort": "Klippe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0513_klippe.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 514,
     "zielwort": "Abhang",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0514_abhang.json",
-    "anzahl": 12690
+    "anzahl": 12642
   },
   {
     "id": 515,
     "zielwort": "Krater",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0515_krater.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 516,
     "zielwort": "Vulkan",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0516_vulkan.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 517,
     "zielwort": "Gletscher",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0517_gletscher.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 518,
     "zielwort": "Lawine",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0518_lawine.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 519,
     "zielwort": "Erdrutsch",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0519_erdrutsch.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 520,
     "zielwort": "Erdbeben",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0520_erdbeben.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 521,
     "zielwort": "Meer",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0521_meer.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 522,
     "zielwort": "Ozean",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0522_ozean.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 523,
     "zielwort": "See",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0523_see.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 524,
     "zielwort": "Teich",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0524_teich.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 525,
     "zielwort": "Tümpel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0525_tümpel.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 526,
     "zielwort": "Fluss",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0526_fluss.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 527,
     "zielwort": "Bach",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0527_bach.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 528,
@@ -3701,21 +3701,21 @@
     "zielwort": "Kanal",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0529_kanal.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 530,
     "zielwort": "Wasserfall",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0530_wasserfall.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 531,
     "zielwort": "Quelle",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0531_quelle.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 532,
@@ -3730,259 +3730,259 @@
     "zielwort": "Ufer",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0533_ufer.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 534,
     "zielwort": "Flussufer",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0534_flussufer.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 535,
     "zielwort": "Strand",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0535_strand.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 536,
     "zielwort": "Sandstrand",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0536_sandstrand.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 537,
     "zielwort": "Küste",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0537_küste.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 538,
     "zielwort": "Bucht",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0538_bucht.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 539,
     "zielwort": "Halbinsel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0539_halbinsel.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 540,
     "zielwort": "Insel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0540_insel.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 541,
     "zielwort": "Riff",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0541_riff.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 542,
     "zielwort": "Korallenriff",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0542_korallenriff.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 543,
     "zielwort": "Welle",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0543_welle.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 544,
     "zielwort": "Flut",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0544_flut.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 545,
     "zielwort": "Ebbe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0545_ebbe.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 546,
     "zielwort": "Gezeiten",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0546_gezeiten.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 547,
     "zielwort": "Strömung",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0547_strömung.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 548,
     "zielwort": "Strudel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0548_strudel.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 549,
     "zielwort": "Pfütze",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0549_pfütze.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 550,
     "zielwort": "Eisberg",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0550_eisberg.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 551,
     "zielwort": "Eisscholle",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0551_eisscholle.json",
-    "anzahl": 12699
+    "anzahl": 12651
   },
   {
     "id": 552,
     "zielwort": "Sonne",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0552_sonne.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 553,
     "zielwort": "Mond",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0553_mond.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 554,
     "zielwort": "Vollmond",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0554_vollmond.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 555,
     "zielwort": "Halbmond",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0555_halbmond.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 556,
     "zielwort": "Neumond",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0556_neumond.json",
-    "anzahl": 12690
+    "anzahl": 12642
   },
   {
     "id": 557,
     "zielwort": "Stern",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0557_stern.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 558,
     "zielwort": "Sternschnuppe",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0558_sternschnuppe.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 559,
     "zielwort": "Planet",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0559_planet.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 560,
     "zielwort": "Erde",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0560_erde.json",
-    "anzahl": 12690
+    "anzahl": 12642
   },
   {
     "id": 561,
     "zielwort": "Himmel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0561_himmel.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 562,
     "zielwort": "Horizont",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0562_horizont.json",
-    "anzahl": 12687
+    "anzahl": 12639
   },
   {
     "id": 563,
     "zielwort": "Wolke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0563_wolke.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 564,
     "zielwort": "Gewitterwolke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0564_gewitterwolke.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 565,
     "zielwort": "Regenwolke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0565_regenwolke.json",
-    "anzahl": 12691
+    "anzahl": 12643
   },
   {
     "id": 566,
     "zielwort": "Nebel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0566_nebel.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 567,
     "zielwort": "Dunst",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0567_dunst.json",
-    "anzahl": 12691
+    "anzahl": 12643
   },
   {
     "id": 568,
     "zielwort": "Tau",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0568_tau.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 569,
     "zielwort": "Morgentau",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0569_morgentau.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 570,
@@ -3997,203 +3997,203 @@
     "zielwort": "Raureif",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0571_raureif.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 572,
     "zielwort": "Regen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0572_regen.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 573,
     "zielwort": "Platzregen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0573_platzregen.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 574,
     "zielwort": "Nieselregen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0574_nieselregen.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 575,
     "zielwort": "Regenschauer",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0575_regenschauer.json",
-    "anzahl": 12693
+    "anzahl": 12645
   },
   {
     "id": 576,
     "zielwort": "Regenbogen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0576_regenbogen.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 577,
     "zielwort": "Regentropfen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0577_regentropfen.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 578,
     "zielwort": "Schnee",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0578_schnee.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 579,
     "zielwort": "Schneeflocke",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0579_schneeflocke.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 580,
     "zielwort": "Schneeball",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0580_schneeball.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 581,
     "zielwort": "Schneemann",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0581_schneemann.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 583,
     "zielwort": "Eis",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0583_eis.json",
-    "anzahl": 12700
+    "anzahl": 12652
   },
   {
     "id": 584,
     "zielwort": "Eiszapfen",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0584_eiszapfen.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 585,
     "zielwort": "Hagel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0585_hagel.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 586,
     "zielwort": "Hagelkorn",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0586_hagelkorn.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 587,
     "zielwort": "Graupel",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0587_graupel.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 588,
     "zielwort": "Frost",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0588_frost.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 589,
     "zielwort": "Glatteis",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0589_glatteis.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 590,
     "zielwort": "Wind",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0590_wind.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 591,
     "zielwort": "Brise",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0591_brise.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 592,
     "zielwort": "Sturm",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0592_sturm.json",
-    "anzahl": 12698
+    "anzahl": 12650
   },
   {
     "id": 593,
     "zielwort": "Orkan",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0593_orkan.json",
-    "anzahl": 12696
+    "anzahl": 12648
   },
   {
     "id": 594,
     "zielwort": "Wirbelsturm",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0594_wirbelsturm.json",
-    "anzahl": 12695
+    "anzahl": 12647
   },
   {
     "id": 595,
     "zielwort": "Tornado",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0595_tornado.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 596,
     "zielwort": "Gewitter",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0596_gewitter.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 597,
     "zielwort": "Blitz",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0597_blitz.json",
-    "anzahl": 12697
+    "anzahl": 12649
   },
   {
     "id": 598,
     "zielwort": "Donner",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0598_donner.json",
-    "anzahl": 12694
+    "anzahl": 12646
   },
   {
     "id": 599,
     "zielwort": "Sonnenschein",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0599_sonnenschein.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 600,
     "zielwort": "Schatten",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0600_schatten.json",
-    "anzahl": 12692
+    "anzahl": 12644
   },
   {
     "id": 601,
@@ -13061,588 +13061,588 @@
     "zielwort": "Buch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1889_buch.json",
-    "anzahl": 12685
+    "anzahl": 12640
   },
   {
     "id": 1890,
     "zielwort": "Bilderbuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1890_bilderbuch.json",
-    "anzahl": 12686
+    "anzahl": 12644
   },
   {
     "id": 1891,
     "zielwort": "Kinderbuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1891_kinderbuch.json",
-    "anzahl": 12686
+    "anzahl": 12643
   },
   {
     "id": 1892,
     "zielwort": "Märchenbuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1892_märchenbuch.json",
-    "anzahl": 12687
+    "anzahl": 12644
   },
   {
     "id": 1893,
     "zielwort": "Comic",
     "kategorie": "Freizeit",
     "datei": "raetsel/1893_comic.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1894,
     "zielwort": "Lexikon",
     "kategorie": "Freizeit",
     "datei": "raetsel/1894_lexikon.json",
-    "anzahl": 12686
+    "anzahl": 12644
   },
   {
     "id": 1895,
     "zielwort": "Wörterbuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1895_wörterbuch.json",
-    "anzahl": 12686
+    "anzahl": 12642
   },
   {
     "id": 1896,
     "zielwort": "Atlas",
     "kategorie": "Freizeit",
     "datei": "raetsel/1896_atlas.json",
-    "anzahl": 12687
+    "anzahl": 12644
   },
   {
     "id": 1897,
     "zielwort": "Zeitung",
     "kategorie": "Freizeit",
     "datei": "raetsel/1897_zeitung.json",
-    "anzahl": 12685
+    "anzahl": 12642
   },
   {
     "id": 1898,
     "zielwort": "Zeitschrift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1898_zeitschrift.json",
-    "anzahl": 12685
+    "anzahl": 12640
   },
   {
     "id": 1899,
     "zielwort": "Magazin",
     "kategorie": "Freizeit",
     "datei": "raetsel/1899_magazin.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1900,
     "zielwort": "Heft",
     "kategorie": "Freizeit",
     "datei": "raetsel/1900_heft.json",
-    "anzahl": 12685
+    "anzahl": 12639
   },
   {
     "id": 1901,
     "zielwort": "Schulheft",
     "kategorie": "Freizeit",
     "datei": "raetsel/1901_schulheft.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1902,
     "zielwort": "Notizbuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1902_notizbuch.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1903,
     "zielwort": "Tagebuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1903_tagebuch.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1904,
     "zielwort": "Kalender",
     "kategorie": "Freizeit",
     "datei": "raetsel/1904_kalender.json",
-    "anzahl": 12686
+    "anzahl": 12638
   },
   {
     "id": 1905,
     "zielwort": "Wandkalender",
     "kategorie": "Freizeit",
     "datei": "raetsel/1905_wandkalender.json",
-    "anzahl": 12687
+    "anzahl": 12640
   },
   {
     "id": 1906,
     "zielwort": "Stift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1906_stift.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1907,
     "zielwort": "Bleistift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1907_bleistift.json",
-    "anzahl": 12686
+    "anzahl": 12642
   },
   {
     "id": 1908,
     "zielwort": "Buntstift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1908_buntstift.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1909,
     "zielwort": "Filzstift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1909_filzstift.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1910,
     "zielwort": "Füller",
     "kategorie": "Freizeit",
     "datei": "raetsel/1910_füller.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1911,
     "zielwort": "Kugelschreiber",
     "kategorie": "Freizeit",
     "datei": "raetsel/1911_kugelschreiber.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1912,
     "zielwort": "Textmarker",
     "kategorie": "Freizeit",
     "datei": "raetsel/1912_textmarker.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1913,
     "zielwort": "Kreide",
     "kategorie": "Freizeit",
     "datei": "raetsel/1913_kreide.json",
-    "anzahl": 12686
+    "anzahl": 12643
   },
   {
     "id": 1915,
     "zielwort": "Radiergummi",
     "kategorie": "Freizeit",
     "datei": "raetsel/1915_radiergummi.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1916,
     "zielwort": "Spitzer",
     "kategorie": "Freizeit",
     "datei": "raetsel/1916_spitzer.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1917,
     "zielwort": "Lineal",
     "kategorie": "Freizeit",
     "datei": "raetsel/1917_lineal.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1918,
     "zielwort": "Geodreieck",
     "kategorie": "Freizeit",
     "datei": "raetsel/1918_geodreieck.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1919,
     "zielwort": "Zirkel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1919_zirkel.json",
-    "anzahl": 12686
+    "anzahl": 12639
   },
   {
     "id": 1920,
     "zielwort": "Schere",
     "kategorie": "Freizeit",
     "datei": "raetsel/1920_schere.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1921,
     "zielwort": "Kleber",
     "kategorie": "Freizeit",
     "datei": "raetsel/1921_kleber.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1922,
     "zielwort": "Klebestift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1922_klebestift.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1923,
     "zielwort": "Tesafilm",
     "kategorie": "Freizeit",
     "datei": "raetsel/1923_tesafilm.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1924,
     "zielwort": "Rucksack",
     "kategorie": "Freizeit",
     "datei": "raetsel/1924_rucksack.json",
-    "anzahl": 12686
+    "anzahl": 12639
   },
   {
     "id": 1925,
     "zielwort": "Schulranzen",
     "kategorie": "Freizeit",
     "datei": "raetsel/1925_schulranzen.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1926,
     "zielwort": "Mäppchen",
     "kategorie": "Freizeit",
     "datei": "raetsel/1926_mäppchen.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1927,
     "zielwort": "Federmäppchen",
     "kategorie": "Freizeit",
     "datei": "raetsel/1927_federmäppchen.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1929,
     "zielwort": "Wasserfarben",
     "kategorie": "Freizeit",
     "datei": "raetsel/1929_wasserfarben.json",
-    "anzahl": 12687
+    "anzahl": 12640
   },
   {
     "id": 1930,
     "zielwort": "Staffelei",
     "kategorie": "Freizeit",
     "datei": "raetsel/1930_staffelei.json",
-    "anzahl": 12687
+    "anzahl": 12640
   },
   {
     "id": 1931,
     "zielwort": "Leinwand",
     "kategorie": "Freizeit",
     "datei": "raetsel/1931_leinwand.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1932,
     "zielwort": "Ball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1932_ball.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1933,
     "zielwort": "Fußball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1933_fußball.json",
-    "anzahl": 12686
+    "anzahl": 12638
   },
   {
     "id": 1934,
     "zielwort": "Basketball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1934_basketball.json",
-    "anzahl": 12687
+    "anzahl": 12640
   },
   {
     "id": 1935,
     "zielwort": "Volleyball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1935_volleyball.json",
-    "anzahl": 12686
+    "anzahl": 12638
   },
   {
     "id": 1936,
     "zielwort": "Handball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1936_handball.json",
-    "anzahl": 12686
+    "anzahl": 12638
   },
   {
     "id": 1937,
     "zielwort": "Tennisball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1937_tennisball.json",
-    "anzahl": 12687
+    "anzahl": 12637
   },
   {
     "id": 1938,
     "zielwort": "Tischtennisball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1938_tischtennisball.json",
-    "anzahl": 12687
+    "anzahl": 12637
   },
   {
     "id": 1939,
     "zielwort": "Golfball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1939_golfball.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1940,
     "zielwort": "Federball",
     "kategorie": "Freizeit",
     "datei": "raetsel/1940_federball.json",
-    "anzahl": 12687
+    "anzahl": 12637
   },
   {
     "id": 1941,
     "zielwort": "Schläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1941_schläger.json",
-    "anzahl": 12686
+    "anzahl": 12636
   },
   {
     "id": 1942,
     "zielwort": "Tennisschläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1942_tennisschläger.json",
-    "anzahl": 12687
+    "anzahl": 12637
   },
   {
     "id": 1943,
     "zielwort": "Tischtennisschläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1943_tischtennisschläger.json",
-    "anzahl": 12687
+    "anzahl": 12637
   },
   {
     "id": 1944,
     "zielwort": "Badmintonschläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1944_badmintonschläger.json",
-    "anzahl": 12687
+    "anzahl": 12637
   },
   {
     "id": 1945,
     "zielwort": "Golfschläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1945_golfschläger.json",
-    "anzahl": 12687
+    "anzahl": 12640
   },
   {
     "id": 1946,
     "zielwort": "Hockeyschläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1946_hockeyschläger.json",
-    "anzahl": 12687
+    "anzahl": 12639
   },
   {
     "id": 1947,
     "zielwort": "Baseballschläger",
     "kategorie": "Freizeit",
     "datei": "raetsel/1947_baseballschläger.json",
-    "anzahl": 12686
+    "anzahl": 12638
   },
   {
     "id": 1948,
     "zielwort": "Tor",
     "kategorie": "Freizeit",
     "datei": "raetsel/1948_tor.json",
-    "anzahl": 12686
+    "anzahl": 12636
   },
   {
     "id": 1949,
     "zielwort": "Fußballtor",
     "kategorie": "Freizeit",
     "datei": "raetsel/1949_fußballtor.json",
-    "anzahl": 12687
+    "anzahl": 12639
   },
   {
     "id": 1950,
     "zielwort": "Netz",
     "kategorie": "Freizeit",
     "datei": "raetsel/1950_netz.json",
-    "anzahl": 12685
+    "anzahl": 12637
   },
   {
     "id": 1951,
     "zielwort": "Korb",
     "kategorie": "Freizeit",
     "datei": "raetsel/1951_korb.json",
-    "anzahl": 12686
+    "anzahl": 12638
   },
   {
     "id": 1952,
     "zielwort": "Basketballkorb",
     "kategorie": "Freizeit",
     "datei": "raetsel/1952_basketballkorb.json",
-    "anzahl": 12687
+    "anzahl": 12638
   },
   {
     "id": 1953,
     "zielwort": "Ski",
     "kategorie": "Freizeit",
     "datei": "raetsel/1953_ski.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1954,
     "zielwort": "Snowboard",
     "kategorie": "Freizeit",
     "datei": "raetsel/1954_snowboard.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1955,
     "zielwort": "Schlittschuh",
     "kategorie": "Freizeit",
     "datei": "raetsel/1955_schlittschuh.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1956,
     "zielwort": "Inlineskates",
     "kategorie": "Freizeit",
     "datei": "raetsel/1956_inlineskates.json",
-    "anzahl": 12687
+    "anzahl": 12645
   },
   {
     "id": 1957,
     "zielwort": "Rollschuhe",
     "kategorie": "Freizeit",
     "datei": "raetsel/1957_rollschuhe.json",
-    "anzahl": 12687
+    "anzahl": 12645
   },
   {
     "id": 1958,
     "zielwort": "Helm",
     "kategorie": "Freizeit",
     "datei": "raetsel/1958_helm.json",
-    "anzahl": 12686
+    "anzahl": 12637
   },
   {
     "id": 1959,
     "zielwort": "Fahrradhelm",
     "kategorie": "Freizeit",
     "datei": "raetsel/1959_fahrradhelm.json",
-    "anzahl": 12687
+    "anzahl": 12638
   },
   {
     "id": 1960,
     "zielwort": "Skihelm",
     "kategorie": "Freizeit",
     "datei": "raetsel/1960_skihelm.json",
-    "anzahl": 12687
+    "anzahl": 12638
   },
   {
     "id": 1961,
     "zielwort": "Schwimmbrille",
     "kategorie": "Freizeit",
     "datei": "raetsel/1961_schwimmbrille.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1962,
     "zielwort": "Taucherbrille",
     "kategorie": "Freizeit",
     "datei": "raetsel/1962_taucherbrille.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1963,
     "zielwort": "Schnorchel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1963_schnorchel.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1964,
     "zielwort": "Schwimmflügel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1964_schwimmflügel.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1965,
     "zielwort": "Luftmatratze",
     "kategorie": "Freizeit",
     "datei": "raetsel/1965_luftmatratze.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1966,
     "zielwort": "Schwimmring",
     "kategorie": "Freizeit",
     "datei": "raetsel/1966_schwimmring.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1967,
     "zielwort": "Zelt",
     "kategorie": "Freizeit",
     "datei": "raetsel/1967_zelt.json",
-    "anzahl": 12686
+    "anzahl": 12644
   },
   {
     "id": 1968,
     "zielwort": "Schlafsack",
     "kategorie": "Freizeit",
     "datei": "raetsel/1968_schlafsack.json",
-    "anzahl": 12686
+    "anzahl": 12642
   },
   {
     "id": 1969,
     "zielwort": "Isomatte",
     "kategorie": "Freizeit",
     "datei": "raetsel/1969_isomatte.json",
-    "anzahl": 12687
+    "anzahl": 12645
   },
   {
     "id": 1970,
     "zielwort": "Lagerfeuer",
     "kategorie": "Freizeit",
     "datei": "raetsel/1970_lagerfeuer.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1971,
     "zielwort": "Angel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1971_angel.json",
-    "anzahl": 12686
+    "anzahl": 12644
   },
   {
     "id": 1972,
     "zielwort": "Angelrute",
     "kategorie": "Freizeit",
     "datei": "raetsel/1972_angelrute.json",
-    "anzahl": 12687
+    "anzahl": 12645
   },
   {
     "id": 1973,
     "zielwort": "Kescher",
     "kategorie": "Freizeit",
     "datei": "raetsel/1973_kescher.json",
-    "anzahl": 12687
+    "anzahl": 12644
   },
   {
     "id": 1974,
     "zielwort": "Gitarre",
     "kategorie": "Freizeit",
     "datei": "raetsel/1974_gitarre.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1975,
@@ -13657,167 +13657,167 @@
     "zielwort": "Klavier",
     "kategorie": "Freizeit",
     "datei": "raetsel/1976_klavier.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1977,
     "zielwort": "Flügel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1977_flügel.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1978,
     "zielwort": "Keyboard",
     "kategorie": "Freizeit",
     "datei": "raetsel/1978_keyboard.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1979,
     "zielwort": "Geige",
     "kategorie": "Freizeit",
     "datei": "raetsel/1979_geige.json",
-    "anzahl": 12686
+    "anzahl": 12642
   },
   {
     "id": 1980,
     "zielwort": "Violine",
     "kategorie": "Freizeit",
     "datei": "raetsel/1980_violine.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1981,
     "zielwort": "Cello",
     "kategorie": "Freizeit",
     "datei": "raetsel/1981_cello.json",
-    "anzahl": 12687
+    "anzahl": 12643
   },
   {
     "id": 1982,
     "zielwort": "Kontrabass",
     "kategorie": "Freizeit",
     "datei": "raetsel/1982_kontrabass.json",
-    "anzahl": 12686
+    "anzahl": 12642
   },
   {
     "id": 1983,
     "zielwort": "Harfe",
     "kategorie": "Freizeit",
     "datei": "raetsel/1983_harfe.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1984,
     "zielwort": "Flöte",
     "kategorie": "Freizeit",
     "datei": "raetsel/1984_flöte.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1985,
     "zielwort": "Blockflöte",
     "kategorie": "Freizeit",
     "datei": "raetsel/1985_blockflöte.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1986,
     "zielwort": "Querflöte",
     "kategorie": "Freizeit",
     "datei": "raetsel/1986_querflöte.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1987,
     "zielwort": "Trompete",
     "kategorie": "Freizeit",
     "datei": "raetsel/1987_trompete.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1988,
     "zielwort": "Posaune",
     "kategorie": "Freizeit",
     "datei": "raetsel/1988_posaune.json",
-    "anzahl": 12687
+    "anzahl": 12641
   },
   {
     "id": 1989,
     "zielwort": "Saxofon",
     "kategorie": "Freizeit",
     "datei": "raetsel/1989_saxofon.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1990,
     "zielwort": "Klarinette",
     "kategorie": "Freizeit",
     "datei": "raetsel/1990_klarinette.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1991,
     "zielwort": "Trommel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1991_trommel.json",
-    "anzahl": 12686
+    "anzahl": 12640
   },
   {
     "id": 1992,
     "zielwort": "Schlagzeug",
     "kategorie": "Freizeit",
     "datei": "raetsel/1992_schlagzeug.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1994,
     "zielwort": "Triangel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1994_triangel.json",
-    "anzahl": 12687
+    "anzahl": 12642
   },
   {
     "id": 1995,
     "zielwort": "Mundharmonika",
     "kategorie": "Freizeit",
     "datei": "raetsel/1995_mundharmonika.json",
-    "anzahl": 12686
+    "anzahl": 12641
   },
   {
     "id": 1996,
     "zielwort": "Akkordeon",
     "kategorie": "Freizeit",
     "datei": "raetsel/1996_akkordeon.json",
-    "anzahl": 12686
+    "anzahl": 12643
   },
   {
     "id": 1997,
     "zielwort": "Puppe",
     "kategorie": "Freizeit",
     "datei": "raetsel/1997_puppe.json",
-    "anzahl": 12686
+    "anzahl": 12643
   },
   {
     "id": 1998,
     "zielwort": "Teddybär",
     "kategorie": "Freizeit",
     "datei": "raetsel/1998_teddybär.json",
-    "anzahl": 12687
+    "anzahl": 12645
   },
   {
     "id": 1999,
     "zielwort": "Kuscheltier",
     "kategorie": "Freizeit",
     "datei": "raetsel/1999_kuscheltier.json",
-    "anzahl": 12687
+    "anzahl": 12644
   },
   {
     "id": 2000,
     "zielwort": "Baustein",
     "kategorie": "Freizeit",
     "datei": "raetsel/2000_baustein.json",
-    "anzahl": 12686
+    "anzahl": 12647
   }
 ]
