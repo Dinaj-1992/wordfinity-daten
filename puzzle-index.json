@@ -8262,140 +8262,140 @@
     "zielwort": "Auto",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1201_auto.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1202,
     "zielwort": "Kleinwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1202_kleinwagen.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1203,
     "zielwort": "Kombi",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1203_kombi.json",
-    "anzahl": 12685
+    "anzahl": 12688
   },
   {
     "id": 1204,
     "zielwort": "Limousine",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1204_limousine.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1205,
     "zielwort": "Cabrio",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1205_cabrio.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1206,
     "zielwort": "Geländewagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1206_geländewagen.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1207,
     "zielwort": "Sportwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1207_sportwagen.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 1208,
     "zielwort": "Rennwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1208_rennwagen.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1209,
     "zielwort": "Oldtimer",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1209_oldtimer.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1210,
     "zielwort": "Elektroauto",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1210_elektroauto.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1211,
     "zielwort": "Wohnmobil",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1211_wohnmobil.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1212,
     "zielwort": "Wohnwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1212_wohnwagen.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1213,
     "zielwort": "Camper",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1213_camper.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1214,
     "zielwort": "Bus",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1214_bus.json",
-    "anzahl": 12685
+    "anzahl": 12690
   },
   {
     "id": 1215,
     "zielwort": "Reisebus",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1215_reisebus.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1216,
     "zielwort": "Linienbus",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1216_linienbus.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1217,
     "zielwort": "Schulbus",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1217_schulbus.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1218,
     "zielwort": "Doppeldecker",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1218_doppeldecker.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1219,
     "zielwort": "Kleinbus",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1219_kleinbus.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1220,
     "zielwort": "Straßenbahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1220_straßenbahn.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1221,
@@ -8426,168 +8426,168 @@
     "zielwort": "Eisenbahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1224_eisenbahn.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1225,
     "zielwort": "Schnellzug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1225_schnellzug.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1226,
     "zielwort": "Dampflok",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1226_dampflok.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1227,
     "zielwort": "Lokomotive",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1227_lokomotive.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1228,
     "zielwort": "Waggon",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1228_waggon.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1229,
     "zielwort": "Güterzug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1229_güterzug.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1230,
     "zielwort": "Personenzug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1230_personenzug.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1231,
     "zielwort": "Lkw",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1231_lkw.json",
-    "anzahl": 12685
+    "anzahl": 12690
   },
   {
     "id": 1232,
     "zielwort": "Lastwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1232_lastwagen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1233,
     "zielwort": "Transporter",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1233_transporter.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1234,
     "zielwort": "Lieferwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1234_lieferwagen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1235,
     "zielwort": "Kastenwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1235_kastenwagen.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1236,
     "zielwort": "Muldenkipper",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1236_muldenkipper.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1237,
     "zielwort": "Betonmischer",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1237_betonmischer.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1238,
     "zielwort": "Tankwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1238_tankwagen.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1239,
     "zielwort": "Abschleppwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1239_abschleppwagen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1240,
     "zielwort": "Müllwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1240_müllwagen.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1241,
     "zielwort": "Schneepflug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1241_schneepflug.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1242,
     "zielwort": "Kehrmaschine",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1242_kehrmaschine.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1243,
     "zielwort": "Bagger",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1243_bagger.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1244,
     "zielwort": "Radlader",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1244_radlader.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1245,
     "zielwort": "Planierraupe",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1245_planierraupe.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1246,
     "zielwort": "Gabelstapler",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1246_gabelstapler.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1247,
     "zielwort": "Traktor",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1247_traktor.json",
-    "anzahl": 12685
+    "anzahl": 12688
   },
   {
     "id": 1248,
@@ -8601,35 +8601,35 @@
     "zielwort": "Mähdrescher",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1249_mähdrescher.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1250,
     "zielwort": "Kran",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1250_kran.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1251,
     "zielwort": "Feuerwehrauto",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1251_feuerwehrauto.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1252,
     "zielwort": "Löschfahrzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1252_löschfahrzeug.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1253,
     "zielwort": "Drehleiter",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1253_drehleiter.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1254,
@@ -8643,7 +8643,7 @@
     "zielwort": "Streifenwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1255_streifenwagen.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1256,
@@ -8657,42 +8657,42 @@
     "zielwort": "Rettungswagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1257_rettungswagen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1258,
     "zielwort": "Notarztwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1258_notarztwagen.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1259,
     "zielwort": "Taxi",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1259_taxi.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 1260,
     "zielwort": "Fahrrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1260_fahrrad.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1261,
     "zielwort": "Rennrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1261_rennrad.json",
-    "anzahl": 12686
+    "anzahl": 12693
   },
   {
     "id": 1262,
     "zielwort": "Mountainbike",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1262_mountainbike.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1263,
@@ -8707,56 +8707,56 @@
     "zielwort": "Klapprad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1264_klapprad.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1265,
     "zielwort": "Lastenrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1265_lastenrad.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1266,
     "zielwort": "Hollandrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1266_hollandrad.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1267,
     "zielwort": "Kinderfahrrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1267_kinderfahrrad.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1268,
     "zielwort": "Dreirad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1268_dreirad.json",
-    "anzahl": 12687
+    "anzahl": 12694
   },
   {
     "id": 1269,
     "zielwort": "Laufrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1269_laufrad.json",
-    "anzahl": 12687
+    "anzahl": 12695
   },
   {
     "id": 1270,
     "zielwort": "Einrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1270_einrad.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1271,
     "zielwort": "Roller",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1271_roller.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1272,
@@ -8770,245 +8770,245 @@
     "zielwort": "Motorroller",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1273_motorroller.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1274,
     "zielwort": "Mofa",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1274_mofa.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1275,
     "zielwort": "Moped",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1275_moped.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1276,
     "zielwort": "Motorrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1276_motorrad.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1277,
     "zielwort": "Quad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1277_quad.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1278,
     "zielwort": "Segway",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1278_segway.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1279,
     "zielwort": "Skateboard",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1279_skateboard.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1280,
     "zielwort": "Longboard",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1280_longboard.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1281,
     "zielwort": "Schlitten",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1281_schlitten.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1282,
     "zielwort": "Bob",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1282_bob.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1283,
     "zielwort": "Schneemobil",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1283_schneemobil.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1284,
     "zielwort": "Pistenraupe",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1284_pistenraupe.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1285,
     "zielwort": "Kutsche",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1285_kutsche.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1286,
     "zielwort": "Pferdekutsche",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1286_pferdekutsche.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1287,
     "zielwort": "Bollerwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1287_bollerwagen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1288,
     "zielwort": "Handwagen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1288_handwagen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1289,
     "zielwort": "Schubkarre",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1289_schubkarre.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1290,
     "zielwort": "Anhänger",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1290_anhänger.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1291,
     "zielwort": "Schiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1291_schiff.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1292,
     "zielwort": "Boot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1292_boot.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1293,
     "zielwort": "Ruderboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1293_ruderboot.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1294,
     "zielwort": "Paddelboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1294_paddelboot.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1295,
     "zielwort": "Kanu",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1295_kanu.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1296,
     "zielwort": "Kajak",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1296_kajak.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1297,
     "zielwort": "Schlauchboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1297_schlauchboot.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1298,
     "zielwort": "Tretboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1298_tretboot.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1299,
     "zielwort": "Motorboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1299_motorboot.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1300,
     "zielwort": "Segelboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1300_segelboot.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1301,
     "zielwort": "Segelschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1301_segelschiff.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1302,
     "zielwort": "Yacht",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1302_yacht.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1303,
     "zielwort": "Fähre",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1303_fähre.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1304,
     "zielwort": "Kreuzfahrtschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1304_kreuzfahrtschiff.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1305,
     "zielwort": "Containerschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1305_containerschiff.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1306,
     "zielwort": "Frachtschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1306_frachtschiff.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1307,
     "zielwort": "Tankschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1307_tankschiff.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1308,
@@ -9029,42 +9029,42 @@
     "zielwort": "Eisbrecher",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1310_eisbrecher.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1311,
     "zielwort": "Schlepper",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1311_schlepper.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1312,
     "zielwort": "Hausboot",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1312_hausboot.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1313,
     "zielwort": "Floß",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1313_floß.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1314,
     "zielwort": "Gondel",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1314_gondel.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1315,
     "zielwort": "Katamaran",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1315_katamaran.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1317,
@@ -9079,175 +9079,175 @@
     "zielwort": "Flugzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1318_flugzeug.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1319,
     "zielwort": "Passagierflugzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1319_passagierflugzeug.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1320,
     "zielwort": "Sportflugzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1320_sportflugzeug.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1321,
     "zielwort": "Segelflugzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1321_segelflugzeug.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1322,
     "zielwort": "Wasserflugzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1322_wasserflugzeug.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1323,
     "zielwort": "Propellerflugzeug",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1323_propellerflugzeug.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1324,
     "zielwort": "Düsenjet",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1324_düsenjet.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1325,
     "zielwort": "Hubschrauber",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1325_hubschrauber.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1326,
     "zielwort": "Helikopter",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1326_helikopter.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1327,
     "zielwort": "Heißluftballon",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1327_heißluftballon.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1328,
     "zielwort": "Luftschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1328_luftschiff.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1329,
     "zielwort": "Zeppelin",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1329_zeppelin.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1330,
     "zielwort": "Rakete",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1330_rakete.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1331,
     "zielwort": "Raumschiff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1331_raumschiff.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1332,
     "zielwort": "Gleitschirm",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1332_gleitschirm.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1333,
     "zielwort": "Fallschirm",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1333_fallschirm.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1334,
     "zielwort": "Seilbahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1334_seilbahn.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1335,
     "zielwort": "Gondelbahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1335_gondelbahn.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1336,
     "zielwort": "Sessellift",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1336_sessellift.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1337,
     "zielwort": "Skilift",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1337_skilift.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1338,
     "zielwort": "Straße",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1338_straße.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1339,
     "zielwort": "Landstraße",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1339_landstraße.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1340,
     "zielwort": "Autobahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1340_autobahn.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1341,
     "zielwort": "Hauptstraße",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1341_hauptstraße.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1342,
     "zielwort": "Nebenstraße",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1342_nebenstraße.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1343,
@@ -9268,28 +9268,28 @@
     "zielwort": "Fußgängerzone",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1345_fußgängerzone.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1346,
     "zielwort": "Spielstraße",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1346_spielstraße.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1347,
     "zielwort": "Allee",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1347_allee.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1348,
     "zielwort": "Gasse",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1348_gasse.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1349,
@@ -9303,42 +9303,42 @@
     "zielwort": "Feldweg",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1350_feldweg.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1351,
     "zielwort": "Waldweg",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1351_waldweg.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1352,
     "zielwort": "Radweg",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1352_radweg.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1353,
     "zielwort": "Gehweg",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1353_gehweg.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1354,
     "zielwort": "Bürgersteig",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1354_bürgersteig.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1355,
     "zielwort": "Kreuzung",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1355_kreuzung.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1356,
@@ -9352,7 +9352,7 @@
     "zielwort": "Ampel",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1357_ampel.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1358,
@@ -9366,42 +9366,42 @@
     "zielwort": "Stoppschild",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1359_stoppschild.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1360,
     "zielwort": "Zebrastreifen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1360_zebrastreifen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1361,
     "zielwort": "Brücke",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1361_brücke.json",
-    "anzahl": 12685
+    "anzahl": 12687
   },
   {
     "id": 1362,
     "zielwort": "Autobahnbrücke",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1362_autobahnbrücke.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1363,
     "zielwort": "Eisenbahnbrücke",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1363_eisenbahnbrücke.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1364,
     "zielwort": "Hängebrücke",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1364_hängebrücke.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1365,
@@ -9415,14 +9415,14 @@
     "zielwort": "Unterführung",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1366_unterführung.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1367,
     "zielwort": "Überführung",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1367_überführung.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1368,
@@ -9443,42 +9443,42 @@
     "zielwort": "Gleis",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1370_gleis.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1371,
     "zielwort": "Schiene",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1371_schiene.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1372,
     "zielwort": "Bahnhof",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1372_bahnhof.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1373,
     "zielwort": "Hauptbahnhof",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1373_hauptbahnhof.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1374,
     "zielwort": "Bahnsteig",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1374_bahnsteig.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1375,
     "zielwort": "Haltestelle",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1375_haltestelle.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1376,
@@ -9492,70 +9492,70 @@
     "zielwort": "Flughafen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1377_flughafen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1378,
     "zielwort": "Landebahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1378_landebahn.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1379,
     "zielwort": "Startbahn",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1379_startbahn.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1380,
     "zielwort": "Hafen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1380_hafen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1381,
     "zielwort": "Seehafen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1381_seehafen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1382,
     "zielwort": "Yachthafen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1382_yachthafen.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1383,
     "zielwort": "Anlegestelle",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1383_anlegestelle.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1384,
     "zielwort": "Pier",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1384_pier.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1385,
     "zielwort": "Leuchtturm",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1385_leuchtturm.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1386,
     "zielwort": "Boje",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1386_boje.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1387,
@@ -9594,70 +9594,70 @@
     "zielwort": "Reifen",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1391_reifen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1392,
     "zielwort": "Rad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1392_rad.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1393,
     "zielwort": "Felge",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1393_felge.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1394,
     "zielwort": "Lenkrad",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1394_lenkrad.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1395,
     "zielwort": "Auspuff",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1395_auspuff.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1396,
     "zielwort": "Motor",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1396_motor.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1397,
     "zielwort": "Scheinwerfer",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1397_scheinwerfer.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1398,
     "zielwort": "Blinker",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1398_blinker.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1399,
     "zielwort": "Hupe",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1399_hupe.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1400,
     "zielwort": "Sicherheitsgurt",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1400_sicherheitsgurt.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1401,
