@@ -11060,35 +11060,35 @@
     "zielwort": "Haus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1601_haus.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1602,
     "zielwort": "Wohnhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1602_wohnhaus.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1603,
     "zielwort": "Einfamilienhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1603_einfamilienhaus.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1604,
     "zielwort": "Mehrfamilienhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1604_mehrfamilienhaus.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1605,
     "zielwort": "Reihenhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1605_reihenhaus.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1606,
@@ -11109,224 +11109,224 @@
     "zielwort": "Wolkenkratzer",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1608_wolkenkratzer.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1609,
     "zielwort": "Bungalow",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1609_bungalow.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1610,
     "zielwort": "Villa",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1610_villa.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1611,
     "zielwort": "Bauernhof",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1611_bauernhof.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1612,
     "zielwort": "Gutshof",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1612_gutshof.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1613,
     "zielwort": "Forsthaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1613_forsthaus.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1614,
     "zielwort": "Jagdhütte",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1614_jagdhütte.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1615,
     "zielwort": "Berghütte",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1615_berghütte.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1616,
     "zielwort": "Almhütte",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1616_almhütte.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1617,
     "zielwort": "Holzhütte",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1617_holzhütte.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1618,
     "zielwort": "Gartenhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1618_gartenhaus.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1619,
     "zielwort": "Laube",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1619_laube.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1620,
     "zielwort": "Schuppen",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1620_schuppen.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1621,
     "zielwort": "Scheune",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1621_scheune.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1622,
     "zielwort": "Stall",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1622_stall.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1623,
     "zielwort": "Pferdestall",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1623_pferdestall.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1624,
     "zielwort": "Kuhstall",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1624_kuhstall.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1625,
     "zielwort": "Hühnerstall",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1625_hühnerstall.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1626,
     "zielwort": "Schweinestall",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1626_schweinestall.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1627,
     "zielwort": "Silo",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1627_silo.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1628,
     "zielwort": "Gewächshaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1628_gewächshaus.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1629,
     "zielwort": "Wintergarten",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1629_wintergarten.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1630,
     "zielwort": "Garage",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1630_garage.json",
-    "anzahl": 12685
+    "anzahl": 12690
   },
   {
     "id": 1631,
     "zielwort": "Carport",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1631_carport.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1632,
     "zielwort": "Parkhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1632_parkhaus.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1633,
     "zielwort": "Tiefgarage",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1633_tiefgarage.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1634,
     "zielwort": "Parkplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1634_parkplatz.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1635,
     "zielwort": "Rastplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1635_rastplatz.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1636,
     "zielwort": "Raststätte",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1636_raststätte.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1637,
     "zielwort": "Tankstelle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1637_tankstelle.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1638,
     "zielwort": "Waschanlage",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1638_waschanlage.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1639,
     "zielwort": "Werkstatt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1639_werkstatt.json",
-    "anzahl": 12686
+    "anzahl": 12683
   },
   {
     "id": 1640,
@@ -11340,28 +11340,28 @@
     "zielwort": "Fabrik",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1641_fabrik.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1642,
     "zielwort": "Lagerhalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1642_lagerhalle.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1643,
     "zielwort": "Halle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1643_halle.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1644,
     "zielwort": "Kraftwerk",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1644_kraftwerk.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1645,
@@ -11382,56 +11382,56 @@
     "zielwort": "Wassermühle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1647_wassermühle.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1648,
     "zielwort": "Sägewerk",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1648_sägewerk.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1649,
     "zielwort": "Bäckerei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1649_bäckerei.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1650,
     "zielwort": "Konditorei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1650_konditorei.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1651,
     "zielwort": "Metzgerei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1651_metzgerei.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1652,
     "zielwort": "Fleischerei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1652_fleischerei.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1653,
     "zielwort": "Käserei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1653_käserei.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1654,
     "zielwort": "Molkerei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1654_molkerei.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1655,
@@ -11445,77 +11445,77 @@
     "zielwort": "Drogerie",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1656_drogerie.json",
-    "anzahl": 12686
+    "anzahl": 12683
   },
   {
     "id": 1657,
     "zielwort": "Supermarkt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1657_supermarkt.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1658,
     "zielwort": "Discounter",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1658_discounter.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1659,
     "zielwort": "Lebensmittelladen",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1659_lebensmittelladen.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1661,
     "zielwort": "Kaufhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1661_kaufhaus.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1662,
     "zielwort": "Einkaufszentrum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1662_einkaufszentrum.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1663,
     "zielwort": "Markthalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1663_markthalle.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1664,
     "zielwort": "Marktplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1664_marktplatz.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1665,
     "zielwort": "Wochenmarkt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1665_wochenmarkt.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1666,
     "zielwort": "Flohmarkt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1666_flohmarkt.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 1667,
     "zielwort": "Buchhandlung",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1667_buchhandlung.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1668,
@@ -11529,329 +11529,329 @@
     "zielwort": "Bibliothek",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1669_bibliothek.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1670,
     "zielwort": "Blumenladen",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1670_blumenladen.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1671,
     "zielwort": "Gärtnerei",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1671_gärtnerei.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1672,
     "zielwort": "Baumarkt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1672_baumarkt.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1673,
     "zielwort": "Möbelhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1673_möbelhaus.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1674,
     "zielwort": "Spielzeugladen",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1674_spielzeugladen.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1675,
     "zielwort": "Schuhgeschäft",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1675_schuhgeschäft.json",
-    "anzahl": 12687
+    "anzahl": 12692
   },
   {
     "id": 1676,
     "zielwort": "Bekleidungsgeschäft",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1676_bekleidungsgeschäft.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1677,
     "zielwort": "Juwelier",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1677_juwelier.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1679,
     "zielwort": "Friseursalon",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1679_friseursalon.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1680,
     "zielwort": "Postfiliale",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1680_postfiliale.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1681,
     "zielwort": "Bankfiliale",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1681_bankfiliale.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1682,
     "zielwort": "Sparkasse",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1682_sparkasse.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1683,
     "zielwort": "Rathaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1683_rathaus.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1684,
     "zielwort": "Bürgeramt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1684_bürgeramt.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1685,
     "zielwort": "Finanzamt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1685_finanzamt.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1686,
     "zielwort": "Gerichtsgebäude",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1686_gerichtsgebäude.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1687,
     "zielwort": "Polizeiwache",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1687_polizeiwache.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1688,
     "zielwort": "Feuerwache",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1688_feuerwache.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1689,
     "zielwort": "Krankenhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1689_krankenhaus.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1690,
     "zielwort": "Klinik",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1690_klinik.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1691,
     "zielwort": "Kinderklinik",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1691_kinderklinik.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1692,
     "zielwort": "Arztpraxis",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1692_arztpraxis.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1693,
     "zielwort": "Zahnarztpraxis",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1693_zahnarztpraxis.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1694,
     "zielwort": "Tierarztpraxis",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1694_tierarztpraxis.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1695,
     "zielwort": "Tierheim",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1695_tierheim.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1696,
     "zielwort": "Altenheim",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1696_altenheim.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1697,
     "zielwort": "Pflegeheim",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1697_pflegeheim.json",
-    "anzahl": 12686
+    "anzahl": 12692
   },
   {
     "id": 1698,
     "zielwort": "Kindergarten",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1698_kindergarten.json",
-    "anzahl": 12687
+    "anzahl": 12690
   },
   {
     "id": 1699,
     "zielwort": "Kita",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1699_kita.json",
-    "anzahl": 12685
+    "anzahl": 12690
   },
   {
     "id": 1700,
     "zielwort": "Vorschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1700_vorschule.json",
-    "anzahl": 12687
+    "anzahl": 12693
   },
   {
     "id": 1701,
     "zielwort": "Schule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1701_schule.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1702,
     "zielwort": "Grundschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1702_grundschule.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1703,
     "zielwort": "Realschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1703_realschule.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1704,
     "zielwort": "Gymnasium",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1704_gymnasium.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1705,
     "zielwort": "Gesamtschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1705_gesamtschule.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1706,
     "zielwort": "Berufsschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1706_berufsschule.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1707,
     "zielwort": "Musikschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1707_musikschule.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1708,
     "zielwort": "Fahrschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1708_fahrschule.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1709,
     "zielwort": "Tanzschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1709_tanzschule.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1710,
     "zielwort": "Volkshochschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1710_volkshochschule.json",
-    "anzahl": 12686
+    "anzahl": 12691
   },
   {
     "id": 1711,
     "zielwort": "Universität",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1711_universität.json",
-    "anzahl": 12685
+    "anzahl": 12688
   },
   {
     "id": 1712,
     "zielwort": "Hochschule",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1712_hochschule.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1713,
     "zielwort": "Hörsaal",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1713_hörsaal.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1714,
     "zielwort": "Klassenzimmer",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1714_klassenzimmer.json",
-    "anzahl": 12686
+    "anzahl": 12690
   },
   {
     "id": 1715,
     "zielwort": "Turnhalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1715_turnhalle.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1716,
     "zielwort": "Sporthalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1716_sporthalle.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1717,
@@ -11865,28 +11865,28 @@
     "zielwort": "Fußballstadion",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1718_fußballstadion.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1719,
     "zielwort": "Sportplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1719_sportplatz.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1720,
     "zielwort": "Bolzplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1720_bolzplatz.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1721,
     "zielwort": "Tennisplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1721_tennisplatz.json",
-    "anzahl": 12687
+    "anzahl": 12683
   },
   {
     "id": 1722,
@@ -11907,7 +11907,7 @@
     "zielwort": "Reitplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1724_reitplatz.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1725,
@@ -11928,21 +11928,21 @@
     "zielwort": "Schwimmbad",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1727_schwimmbad.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1728,
     "zielwort": "Hallenbad",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1728_hallenbad.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1729,
     "zielwort": "Freibad",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1729_freibad.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1730,
@@ -11956,49 +11956,49 @@
     "zielwort": "Therme",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1731_therme.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1732,
     "zielwort": "Sauna",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1732_sauna.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1733,
     "zielwort": "Fitnessstudio",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1733_fitnessstudio.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1734,
     "zielwort": "Kletterhalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1734_kletterhalle.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1735,
     "zielwort": "Bowlingbahn",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1735_bowlingbahn.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1736,
     "zielwort": "Kegelbahn",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1736_kegelbahn.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1737,
     "zielwort": "Minigolfplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1737_minigolfplatz.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1738,
@@ -12012,35 +12012,35 @@
     "zielwort": "Abenteuerspielplatz",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1739_abenteuerspielplatz.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1740,
     "zielwort": "Sandkasten",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1740_sandkasten.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1741,
     "zielwort": "Freizeitpark",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1741_freizeitpark.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1742,
     "zielwort": "Vergnügungspark",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1742_vergnügungspark.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1743,
     "zielwort": "Jahrmarkt",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1743_jahrmarkt.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1744,
@@ -12075,7 +12075,7 @@
     "zielwort": "Tierpark",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1748_tierpark.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1749,
@@ -12096,203 +12096,203 @@
     "zielwort": "Terrarium",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1751_terrarium.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1752,
     "zielwort": "Planetarium",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1752_planetarium.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1753,
     "zielwort": "Sternwarte",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1753_sternwarte.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1754,
     "zielwort": "Museum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1754_museum.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1755,
     "zielwort": "Kunstmuseum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1755_kunstmuseum.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1756,
     "zielwort": "Heimatmuseum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1756_heimatmuseum.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1757,
     "zielwort": "Freilichtmuseum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1757_freilichtmuseum.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1758,
     "zielwort": "Galerie",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1758_galerie.json",
-    "anzahl": 12685
+    "anzahl": 12684
   },
   {
     "id": 1759,
     "zielwort": "Theater",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1759_theater.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1760,
     "zielwort": "Opernhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1760_opernhaus.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1761,
     "zielwort": "Schauspielhaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1761_schauspielhaus.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1762,
     "zielwort": "Puppentheater",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1762_puppentheater.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1763,
     "zielwort": "Kino",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1763_kino.json",
-    "anzahl": 12686
+    "anzahl": 12683
   },
   {
     "id": 1764,
     "zielwort": "Konzertsaal",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1764_konzertsaal.json",
-    "anzahl": 12686
+    "anzahl": 12684
   },
   {
     "id": 1765,
     "zielwort": "Konzerthalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1765_konzerthalle.json",
-    "anzahl": 12687
+    "anzahl": 12685
   },
   {
     "id": 1766,
     "zielwort": "Messehalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1766_messehalle.json",
-    "anzahl": 12687
+    "anzahl": 12691
   },
   {
     "id": 1767,
     "zielwort": "Veranstaltungshalle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1767_veranstaltungshalle.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1768,
     "zielwort": "Kulturzentrum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1768_kulturzentrum.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1769,
     "zielwort": "Jugendzentrum",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1769_jugendzentrum.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1770,
     "zielwort": "Gemeindehaus",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1770_gemeindehaus.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1771,
     "zielwort": "Kirche",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1771_kirche.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1772,
     "zielwort": "Dom",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1772_dom.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1773,
     "zielwort": "Kathedrale",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1773_kathedrale.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1774,
     "zielwort": "Kapelle",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1774_kapelle.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1775,
     "zielwort": "Kloster",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1775_kloster.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1776,
     "zielwort": "Moschee",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1776_moschee.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1777,
     "zielwort": "Synagoge",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1777_synagoge.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1778,
     "zielwort": "Tempel",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1778_tempel.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1779,
     "zielwort": "Friedhof",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1779_friedhof.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1780,
@@ -12307,49 +12307,49 @@
     "zielwort": "Burg",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1781_burg.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1782,
     "zielwort": "Ritterburg",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1782_ritterburg.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1783,
     "zielwort": "Palast",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1783_palast.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1784,
     "zielwort": "Festung",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1784_festung.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1785,
     "zielwort": "Ruine",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1785_ruine.json",
-    "anzahl": 12686
+    "anzahl": 12688
   },
   {
     "id": 1786,
     "zielwort": "Turm",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1786_turm.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1787,
     "zielwort": "Aussichtsturm",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1787_aussichtsturm.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1788,
@@ -12363,14 +12363,14 @@
     "zielwort": "Glockenturm",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1789_glockenturm.json",
-    "anzahl": 12687
+    "anzahl": 12689
   },
   {
     "id": 1790,
     "zielwort": "Wasserturm",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1790_wasserturm.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1791,
@@ -12384,28 +12384,28 @@
     "zielwort": "Marktbrunnen",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1792_marktbrunnen.json",
-    "anzahl": 12687
+    "anzahl": 12686
   },
   {
     "id": 1793,
     "zielwort": "Denkmal",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1793_denkmal.json",
-    "anzahl": 12686
+    "anzahl": 12685
   },
   {
     "id": 1794,
     "zielwort": "Park",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1794_park.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1795,
     "zielwort": "Stadtpark",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1795_stadtpark.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1796,
@@ -12427,21 +12427,21 @@
     "zielwort": "Garten",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1798_garten.json",
-    "anzahl": 12686
+    "anzahl": 12687
   },
   {
     "id": 1799,
     "zielwort": "Schrebergarten",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1799_schrebergarten.json",
-    "anzahl": 12687
+    "anzahl": 12688
   },
   {
     "id": 1800,
     "zielwort": "Hotel",
     "kategorie": "Gebäude & Orte",
     "datei": "raetsel/1800_hotel.json",
-    "anzahl": 12686
+    "anzahl": 12689
   },
   {
     "id": 1801,
