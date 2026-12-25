@@ -6871,7 +6871,8 @@
     "zielwort": "Tasche",
     "kategorie": "Kleidung",
     "datei": "raetsel/0998_tasche.json",
-    "anzahl": 12687
+    "anzahl": 12687,
+    "zielwort_entfernt": true
   },
   {
     "id": 999,
