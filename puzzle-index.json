@@ -9548,7 +9548,8 @@
     "zielwort": "Leuchtturm",
     "kategorie": "Fahrzeuge & Verkehr",
     "datei": "raetsel/1385_leuchtturm.json",
-    "anzahl": 12690
+    "anzahl": 12690,
+    "zielwort_entfernt": true
   },
   {
     "id": 1386,
