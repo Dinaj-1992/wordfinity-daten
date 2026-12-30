@@ -13140,14 +13140,16 @@
     "zielwort": "Heft",
     "kategorie": "Freizeit",
     "datei": "raetsel/1900_heft.json",
-    "anzahl": 12639
+    "anzahl": 12639,
+    "zielwort_entfernt": true
   },
   {
     "id": 1901,
     "zielwort": "Schulheft",
     "kategorie": "Freizeit",
     "datei": "raetsel/1901_schulheft.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1902,
@@ -13168,28 +13170,32 @@
     "zielwort": "Kalender",
     "kategorie": "Freizeit",
     "datei": "raetsel/1904_kalender.json",
-    "anzahl": 12638
+    "anzahl": 12638,
+    "zielwort_entfernt": true
   },
   {
     "id": 1905,
     "zielwort": "Wandkalender",
     "kategorie": "Freizeit",
     "datei": "raetsel/1905_wandkalender.json",
-    "anzahl": 12640
+    "anzahl": 12640,
+    "zielwort_entfernt": true
   },
   {
     "id": 1906,
     "zielwort": "Stift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1906_stift.json",
-    "anzahl": 12640
+    "anzahl": 12640,
+    "zielwort_entfernt": true
   },
   {
     "id": 1907,
     "zielwort": "Bleistift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1907_bleistift.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1908,
@@ -13210,91 +13216,104 @@
     "zielwort": "Füller",
     "kategorie": "Freizeit",
     "datei": "raetsel/1910_füller.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1911,
     "zielwort": "Kugelschreiber",
     "kategorie": "Freizeit",
     "datei": "raetsel/1911_kugelschreiber.json",
-    "anzahl": 12640
+    "anzahl": 12640,
+    "zielwort_entfernt": true
   },
   {
     "id": 1912,
     "zielwort": "Textmarker",
     "kategorie": "Freizeit",
     "datei": "raetsel/1912_textmarker.json",
-    "anzahl": 12643
+    "anzahl": 12643,
+    "zielwort_entfernt": true
   },
   {
     "id": 1913,
     "zielwort": "Kreide",
     "kategorie": "Freizeit",
     "datei": "raetsel/1913_kreide.json",
-    "anzahl": 12643
+    "anzahl": 12643,
+    "zielwort_entfernt": true
   },
   {
     "id": 1915,
     "zielwort": "Radiergummi",
     "kategorie": "Freizeit",
     "datei": "raetsel/1915_radiergummi.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1916,
     "zielwort": "Spitzer",
     "kategorie": "Freizeit",
     "datei": "raetsel/1916_spitzer.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1917,
     "zielwort": "Lineal",
     "kategorie": "Freizeit",
     "datei": "raetsel/1917_lineal.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1918,
     "zielwort": "Geodreieck",
     "kategorie": "Freizeit",
     "datei": "raetsel/1918_geodreieck.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1919,
     "zielwort": "Zirkel",
     "kategorie": "Freizeit",
     "datei": "raetsel/1919_zirkel.json",
-    "anzahl": 12639
+    "anzahl": 12639,
+    "zielwort_entfernt": true
   },
   {
     "id": 1920,
     "zielwort": "Schere",
     "kategorie": "Freizeit",
     "datei": "raetsel/1920_schere.json",
-    "anzahl": 12640
+    "anzahl": 12640,
+    "zielwort_entfernt": true
   },
   {
     "id": 1921,
     "zielwort": "Kleber",
     "kategorie": "Freizeit",
     "datei": "raetsel/1921_kleber.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1922,
     "zielwort": "Klebestift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1922_klebestift.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1923,
     "zielwort": "Tesafilm",
     "kategorie": "Freizeit",
     "datei": "raetsel/1923_tesafilm.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1924,
@@ -13308,21 +13327,24 @@
     "zielwort": "Schulranzen",
     "kategorie": "Freizeit",
     "datei": "raetsel/1925_schulranzen.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1926,
     "zielwort": "Mäppchen",
     "kategorie": "Freizeit",
     "datei": "raetsel/1926_mäppchen.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1927,
     "zielwort": "Federmäppchen",
     "kategorie": "Freizeit",
     "datei": "raetsel/1927_federmäppchen.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1929,
