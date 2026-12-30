@@ -4060,14 +4060,16 @@
     "zielwort": "Schneeball",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0580_schneeball.json",
-    "anzahl": 12646
+    "anzahl": 12646,
+    "zielwort_entfernt": true
   },
   {
     "id": 581,
     "zielwort": "Schneemann",
     "kategorie": "Natur & Wetter",
     "datei": "raetsel/0581_schneemann.json",
-    "anzahl": 12648
+    "anzahl": 12648,
+    "zielwort_entfernt": true
   },
   {
     "id": 583,
@@ -13156,7 +13158,8 @@
     "zielwort": "Notizbuch",
     "kategorie": "Freizeit",
     "datei": "raetsel/1902_notizbuch.json",
-    "anzahl": 12641
+    "anzahl": 12641,
+    "zielwort_entfernt": true
   },
   {
     "id": 1903,
@@ -13202,14 +13205,16 @@
     "zielwort": "Buntstift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1908_buntstift.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1909,
     "zielwort": "Filzstift",
     "kategorie": "Freizeit",
     "datei": "raetsel/1909_filzstift.json",
-    "anzahl": 12642
+    "anzahl": 12642,
+    "zielwort_entfernt": true
   },
   {
     "id": 1910,
